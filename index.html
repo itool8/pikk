@@ -1,0 +1,2421 @@
+<!-- Design System -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Our Hearth - Family Dashboard</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-container": "#f98c49",
+              "background": "#fff4ef",
+              "on-secondary-fixed-variant": "#005291",
+              "on-surface-variant": "#7e522c",
+              "secondary-dim": "#005190",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#ffede3",
+              "on-secondary": "#edf3ff",
+              "primary": "#974300",
+              "inverse-on-surface": "#c79266",
+              "secondary-fixed-dim": "#9dc6ff",
+              "on-primary-fixed-variant": "#572400",
+              "on-secondary-fixed": "#003561",
+              "on-tertiary": "#c5ffe7",
+              "secondary-container": "#b6d4ff",
+              "error-container": "#f95630",
+              "surface-variant": "#ffd5b6",
+              "surface-container-high": "#ffdcc3",
+              "on-primary": "#fff0e9",
+              "primary-fixed-dim": "#e87f3d",
+              "primary-fixed": "#f98c49",
+              "on-error": "#ffefec",
+              "tertiary-fixed": "#76f0c7",
+              "surface-container-highest": "#ffd5b6",
+              "on-tertiary-container": "#005843",
+              "secondary": "#005da4",
+              "surface-container": "#ffe3d0",
+              "secondary-fixed": "#b6d4ff",
+              "primary-dim": "#843a00",
+              "on-tertiary-fixed-variant": "#00624b",
+              "tertiary-container": "#76f0c7",
+              "on-primary-fixed": "#1a0600",
+              "on-tertiary-fixed": "#004332",
+              "error-dim": "#b92902",
+              "on-secondary-container": "#004982",
+              "surface-tint": "#974300",
+              "tertiary-fixed-dim": "#67e1ba",
+              "surface-bright": "#fff4ef",
+              "inverse-primary": "#f98c49",
+              "outline": "#9d6c44",
+              "inverse-surface": "#1b0a00",
+              "on-background": "#492604",
+              "on-primary-container": "#491d00",
+              "tertiary": "#006850",
+              "on-surface": "#492604",
+              "surface-dim": "#ffcaa1",
+              "outline-variant": "#d9a175",
+              "error": "#b02500",
+              "surface": "#fff4ef",
+              "tertiary-dim": "#005b46",
+              "on-error-container": "#520c00"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-[#fff4ef] dark:bg-stone-950 w-full top-0 px-6 py-4 sticky z-50">
+<div class="flex justify-between items-center w-full max-w-screen-xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="absolute -inset-1 bg-secondary-fixed-dim blur-lg opacity-40 rounded-full"></div>
+<img alt="Family group photo" class="w-12 h-12 rounded-full object-cover relative z-10 border-2 border-surface-container-lowest" data-alt="Happy family photo in a warm garden setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmYspahCiBn6-Fgli4_hf52zvnsfN1jRIrJsKNa1JU6VjrCiJABVKxpj6xsKf6LM02WKL_PnS_d0ths3kZTy9EG-PVRqY8Ad-309anyYcBMqZQFeBh1oKKiaoEma8vnO85kT4cL4P061fpq2wspbSz_LozUj3IA3rjrn9ERPOUJLogPlHIUzk6LmnZOn-AT0Qb3K5Bqq9BY2IwbZrD7jSC5GOXRxFOLF5k9_yFbD0ZG7SsktO7hWVOKE6h3s2YvJ_Jo8LdIIsvpQtC"/>
+</div>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold text-2xl tracking-tight text-[#974300] dark:text-[#f98c49]">Our Hearth</h1>
+</div>
+<button class="text-[#974300] dark:text-[#f98c49] hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="group_add">group_add</span>
+</button>
+</div>
+</header>
+<main class="max-w-screen-xl mx-auto px-6 mt-8 space-y-8">
+<!-- Welcome Greeting Section -->
+<section class="relative overflow-hidden rounded-xl bg-surface-container-low p-8">
+<div class="relative z-10">
+<h2 class="text-4xl font-bold tracking-tight text-on-surface mb-2">Good morning, Hearth!</h2>
+<p class="text-on-surface-variant body-lg max-w-md">Today is a fresh canvas. Most of your morning chores are already humming along beautifully.</p>
+</div>
+<div class="absolute right-[-5%] bottom-[-20%] w-64 h-64 bg-primary-container opacity-10 rounded-full blur-3xl"></div>
+</section>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Tasks for Today Summary (Bento Large) -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-lg p-8 shadow-[0_8px_32px_rgba(73,38,4,0.04)]">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h3 class="text-2xl font-bold tracking-tight">Tasks for Today</h3>
+<p class="text-on-surface-variant text-sm mt-1">12 of 20 tasks completed family-wide</p>
+</div>
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="checklist">checklist</span>
+</div>
+<div class="space-y-6">
+<!-- Progress Item: Mom -->
+<div class="space-y-2">
+<div class="flex justify-between items-center text-sm font-semibold">
+<span class="flex items-center gap-2">Mom <span class="w-1.5 h-1.5 rounded-full bg-primary"></span></span>
+<span class="text-on-surface-variant">80%</span>
+</div>
+<div class="h-3 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container rounded-full" style="width: 80%"></div>
+</div>
+</div>
+<!-- Progress Item: Dad -->
+<div class="space-y-2">
+<div class="flex justify-between items-center text-sm font-semibold">
+<span class="flex items-center gap-2">Dad <span class="w-1.5 h-1.5 rounded-full bg-secondary"></span></span>
+<span class="text-on-surface-variant">60%</span>
+</div>
+<div class="h-3 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-secondary to-secondary-dim rounded-full" style="width: 60%"></div>
+</div>
+</div>
+<!-- Progress Item: Child -->
+<div class="space-y-2">
+<div class="flex justify-between items-center text-sm font-semibold">
+<span class="flex items-center gap-2">Leo <span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span></span>
+<span class="text-on-surface-variant">40%</span>
+</div>
+<div class="h-3 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-tertiary to-tertiary-fixed-dim rounded-full" style="width: 40%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Next Up (Activity/Chugim) Card -->
+<div class="md:col-span-4 bg-secondary-container text-on-secondary-container rounded-lg p-8 flex flex-col justify-between relative overflow-hidden">
+<div class="relative z-10">
+<div class="bg-surface-container-lowest/30 backdrop-blur-md w-fit p-3 rounded-xl mb-6">
+<span class="material-symbols-outlined text-2xl" data-icon="calendar_month">calendar_month</span>
+</div>
+<h3 class="text-xl font-bold mb-1">Next Up</h3>
+<p class="text-3xl font-black italic tracking-tighter">Basketball Practice</p>
+<p class="mt-4 font-medium opacity-90">Today at 4:30 PM</p>
+<p class="text-sm opacity-75">Leo's Activity • Community Center</p>
+</div>
+<div class="absolute -right-8 -bottom-8 opacity-20">
+<span class="material-symbols-outlined text-[120px]" data-icon="sports_basketball">sports_basketball</span>
+</div>
+</div>
+<!-- Groceries Widget -->
+<div class="md:col-span-4 bg-surface-container-highest rounded-lg p-6 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<h3 class="font-bold text-lg">Quick Groceries</h3>
+<span class="material-symbols-outlined" data-icon="shopping_basket">shopping_basket</span>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container-lowest px-4 py-2 rounded-full text-xs font-bold text-on-surface-variant flex items-center gap-1">
+                        Milk <span class="material-symbols-outlined text-[14px]" data-icon="close">close</span>
+</span>
+<span class="bg-surface-container-lowest px-4 py-2 rounded-full text-xs font-bold text-on-surface-variant flex items-center gap-1">
+                        Eggs <span class="material-symbols-outlined text-[14px]" data-icon="close">close</span>
+</span>
+<span class="bg-surface-container-lowest px-4 py-2 rounded-full text-xs font-bold text-on-surface-variant flex items-center gap-1">
+                        Coffee <span class="material-symbols-outlined text-[14px]" data-icon="close">close</span>
+</span>
+</div>
+<div class="mt-2 flex gap-2">
+<input class="flex-1 bg-surface-container-lowest border-none rounded-full px-4 text-sm focus:ring-2 focus:ring-primary-fixed" placeholder="Add item..." type="text"/>
+<button class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- Household Status (Asymmetric Card) -->
+<div class="md:col-span-8 bg-surface-container-low rounded-lg rounded-tr-[5rem] p-8 flex items-center gap-8 overflow-hidden">
+<div class="flex-1">
+<h3 class="text-xl font-bold mb-2">Household Status</h3>
+<p class="text-on-surface-variant text-sm mb-6">Environment is calm and ready for the evening transition.</p>
+<div class="flex gap-4">
+<div class="text-center">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-on-tertiary-container" data-icon="done_all" data-weight="fill" style="font-variation-settings: 'FILL' 1;">done_all</span>
+</div>
+<span class="text-[10px] font-bold">CLEAN</span>
+</div>
+<div class="text-center">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-primary" data-icon="nest_eco_leaf">nest_eco_leaf</span>
+</div>
+<span class="text-[10px] font-bold">72°F</span>
+</div>
+<div class="text-center">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-primary" data-icon="notifications_active">notifications_active</span>
+</div>
+<span class="text-[10px] font-bold">2 ALERTS</span>
+</div>
+</div>
+</div>
+<div class="hidden sm:block">
+<img alt="Cozy interior" class="w-48 h-32 rounded-lg object-cover rotate-3 shadow-lg" data-alt="Modern cozy minimalist living room with warm lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLiP4b1JtNaUx_xcKpSQt4FKscZB3B32qcQdBqaK7IcFmKw_zslzhVhocfIU9TivggZs7bptIKigoc_70btk_u9bhOBHnREhqKRYsItmEsdY4krqlnNKSkclkYtJKdhh2qXG7p4VhdMSnzwLU-GpWgmGVvg798X-kQkVdFZvZ9aYY9S_-wmD4O85FKrBBlmcweSxQk8IA-Abp2C7NyS4ZsTNFAbqJgrImIq1WDxnQil2DGnfYRFFME78XDHsnbJUjYmlJKAChJmg35"/>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 bg-white/80 dark:bg-stone-900/80 backdrop-blur-md rounded-t-[3rem] pb-safe shadow-[0_-8px_32px_rgba(73,38,4,0.06)]">
+<button class="flex flex-col items-center justify-center bg-gradient-to-br from-[#974300] to-[#f98c49] text-white rounded-full px-6 py-2 transition-all active:scale-90 duration-300">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Dashboard</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full transition-all active:scale-90 duration-300">
+<span class="material-symbols-outlined" data-icon="checklist">checklist</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Tasks</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full transition-all active:scale-90 duration-300">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Calendar</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full transition-all active:scale-90 duration-300">
+<span class="material-symbols-outlined" data-icon="shopping_basket">shopping_basket</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Groceries</span>
+</button>
+</nav>
+<!-- Floating Action Button (Only on appropriate screens) -->
+<button class="fixed bottom-24 right-6 w-14 h-14 bg-gradient-to-br from-primary to-primary-container text-white rounded-full shadow-xl flex items-center justify-center active:scale-90 transition-transform duration-200 z-40">
+<span class="material-symbols-outlined text-2xl" data-icon="add">add</span>
+</button>
+</body></html>
+
+<!-- Family Dashboard -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Household Maintenance - Our Hearth</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-container": "#f98c49",
+              "background": "#fff4ef",
+              "on-secondary-fixed-variant": "#005291",
+              "on-surface-variant": "#7e522c",
+              "secondary-dim": "#005190",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#ffede3",
+              "on-secondary": "#edf3ff",
+              "primary": "#974300",
+              "inverse-on-surface": "#c79266",
+              "secondary-fixed-dim": "#9dc6ff",
+              "on-primary-fixed-variant": "#572400",
+              "on-secondary-fixed": "#003561",
+              "on-tertiary": "#c5ffe7",
+              "secondary-container": "#b6d4ff",
+              "error-container": "#f95630",
+              "surface-variant": "#ffd5b6",
+              "surface-container-high": "#ffdcc3",
+              "on-primary": "#fff0e9",
+              "primary-fixed-dim": "#e87f3d",
+              "primary-fixed": "#f98c49",
+              "on-error": "#ffefec",
+              "tertiary-fixed": "#76f0c7",
+              "surface-container-highest": "#ffd5b6",
+              "on-tertiary-container": "#005843",
+              "secondary": "#005da4",
+              "surface-container": "#ffe3d0",
+              "secondary-fixed": "#b6d4ff",
+              "primary-dim": "#843a00",
+              "on-tertiary-fixed-variant": "#00624b",
+              "tertiary-container": "#76f0c7",
+              "on-primary-fixed": "#1a0600",
+              "on-tertiary-fixed": "#004332",
+              "error-dim": "#b92902",
+              "on-secondary-container": "#004982",
+              "surface-tint": "#974300",
+              "tertiary-fixed-dim": "#67e1ba",
+              "surface-bright": "#fff4ef",
+              "inverse-primary": "#f98c49",
+              "outline": "#9d6c44",
+              "inverse-surface": "#1b0a00",
+              "on-background": "#492604",
+              "on-primary-container": "#491d00",
+              "tertiary": "#006850",
+              "on-surface": "#492604",
+              "surface-dim": "#ffcaa1",
+              "outline-variant": "#d9a175",
+              "error": "#b02500",
+              "surface": "#fff4ef",
+              "tertiary-dim": "#005b46",
+              "on-error-container": "#520c00"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #fff4ef; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .filled-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        .asymmetric-card {
+            border-radius: 2rem 3rem 2rem 2rem;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-[#fff4ef] dark:bg-stone-950 w-full top-0 px-6 py-4 sticky z-50">
+<div class="flex justify-between items-center w-full max-w-screen-xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="absolute inset-0 bg-secondary-fixed-dim blur-xl opacity-40 rounded-full"></div>
+<img alt="Family group photo" class="w-10 h-10 rounded-full object-cover relative z-10 border-2 border-surface-container-highest" data-alt="Happy family portrait in a garden" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCn2kZmqti1t0MEKyMMM-24OQy809WQdJoHceXNUrb4N-Xcakphusd5fGaYd5Uvvr4IjoEyRhGEllUI_Q1QfHw2pOIb5WUXzoSgyH5dbGWkUHdP9vT5-AoGHfyD2rzHLSWg-0RuCqL69Vs7b8dSkomkkv_29mb0qmY--d9-IQT6-NbaPXgDtZ9zlD7yOs87cS0kPA3Gbuc5J3B7_ePKdwsPcQIyzQYqEvEBzsEaVnkLXgHS8MI8Mz1wjCNIJAgArbzgFGT1w0oMRj5"/>
+</div>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold text-2xl tracking-tight text-[#974300] dark:text-[#f98c49]">Our Hearth</h1>
+</div>
+<button class="hover:opacity-80 transition-opacity active:scale-95 duration-200 text-[#974300] dark:text-[#f98c49]">
+<span class="material-symbols-outlined text-3xl" data-icon="group_add">group_add</span>
+</button>
+</div>
+</header>
+<main class="max-w-screen-xl mx-auto px-6 mt-8">
+<!-- Hero / Progress Section -->
+<section class="mb-10">
+<div class="bg-surface-container-low asymmetric-card p-8 flex flex-col md:flex-row md:items-center justify-between gap-6 overflow-hidden relative">
+<div class="relative z-10">
+<h2 class="text-display-md font-extrabold text-4xl mb-2 tracking-tight">Today's Rhythm</h2>
+<p class="text-on-surface-variant text-lg max-w-md">The hearth is warm. 8 of 12 tasks are glowing with completion.</p>
+<div class="mt-6 flex gap-2">
+<span class="bg-tertiary-container text-on-tertiary-container px-6 py-2 rounded-full font-bold text-sm flex items-center gap-2">
+<span class="material-symbols-outlined filled-icon" style="font-variation-settings: 'FILL' 1;">stars</span>
+                            420 XP Earned
+                        </span>
+</div>
+</div>
+<div class="relative z-10 flex -space-x-4">
+<img class="w-16 h-16 rounded-full border-4 border-surface-container-low object-cover" data-alt="Portrait of a young man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIgPI_FUKzv5xQlvxCbZktiNwYGv_gYSGOXzhMZAfLOiR1g_BXtFNu3M5Oy77vZFxiE0a1Bmk7NKALv5sTT9B5id2X84hFmdl91ZM8To7Guw7jch-vly5ljHDJ78CV_07iCzWbCvz0Kyjzy3Mj0WC2hEPNb0HIttawDeYA4qz71xZXEGYo5tPBNLSQOn0Db9vieSnjix05cBDiXfaJnmKagxcwHh5VkIHDyZbZ_LCISZB-5pihIGXCdR-JmkfnYGK2MD5NNZ03Mhn0"/>
+<img class="w-16 h-16 rounded-full border-4 border-surface-container-low object-cover" data-alt="Portrait of a young woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBThRdGey--btSYmI9-ivAfwwzibuzgTI2pRUWbZBEWh0udvZih37-Oe0jw9nk27DeVg4sRggNGTE4FmuEnV_o3v0lnPGiyphWG3BLW6m_DmfqBPr3EwTEy7OjK1RHH5r2D04pAJ0UNdbKQX2uidlWtsNyMsegp3l_OhdpQPJ1TLBZSbymhMcidrL_eNuxa0x3tpw_sxhDQJZaDEGZfPzjohH_kF8vD6cu7SjUXmH_pC_5XZoZelRhlaj4b4geDIAACc4f9ljJBs25p"/>
+<img class="w-16 h-16 rounded-full border-4 border-surface-container-low object-cover" data-alt="Portrait of a child smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjcL8Cs1ZI3Lb8aOlP-dbG7hCcCzh_CkJSSBLOwgBrTwTLULXn1eaE29m_GkJzkCDgEVv1EVNh7rlGWd3w5lxFmtPj0x9CQuhqKKc_wJ6paYPKwj2PGNycS_ajG3WFfto5cBS0Lxpoz802iRG9qQGmTku8la4kXyY2soF0_6FzUbVSiZan_fC6y-raadkKVjPg2mKXnDHD9WzU6ndFagis6i49HiPrkXRwnYzBq8gvnnyLcK7tqzW2mqAAftXnZkzZ69iYl4iwRER7"/>
+<div class="w-16 h-16 rounded-full bg-surface-container-highest border-4 border-surface-container-low flex items-center justify-center text-on-surface-variant font-bold">+2</div>
+</div>
+<!-- Background Decorative Shape -->
+<div class="absolute -right-10 -bottom-10 w-64 h-64 bg-primary-container opacity-10 rounded-full blur-3xl"></div>
+</div>
+</section>
+<!-- Filters Section -->
+<section class="mb-8">
+<div class="flex items-center gap-4 overflow-x-auto pb-2 scrollbar-hide">
+<button class="flex-shrink-0 bg-gradient-to-br from-[#974300] to-[#f98c49] text-white px-6 py-2 rounded-full font-semibold shadow-sm transition-transform active:scale-95">All Souls</button>
+<button class="flex-shrink-0 bg-surface-container-low text-on-surface px-6 py-2 rounded-full font-semibold hover:bg-surface-container transition-colors">Alex</button>
+<button class="flex-shrink-0 bg-surface-container-low text-on-surface px-6 py-2 rounded-full font-semibold hover:bg-surface-container transition-colors">Jordan</button>
+<button class="flex-shrink-0 bg-surface-container-low text-on-surface px-6 py-2 rounded-full font-semibold hover:bg-surface-container transition-colors">Mia</button>
+<button class="flex-shrink-0 bg-surface-container-low text-on-surface px-6 py-2 rounded-full font-semibold hover:bg-surface-container transition-colors">Sam</button>
+</div>
+</section>
+<!-- Tasks Grid -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- Active Tasks -->
+<div class="lg:col-span-8 space-y-3">
+<div class="flex justify-between items-end px-2 mb-4">
+<h3 class="text-xl font-bold tracking-tight">Active Maintenance</h3>
+<span class="text-on-surface-variant text-sm font-medium">4 Remaining</span>
+</div>
+<!-- Task Card 1 -->
+<div class="bg-surface-container-low p-5 rounded-lg flex items-center gap-5 group hover:bg-surface-container transition-all active:scale-[0.98]">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl" data-icon="flatware">flatware</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-lg leading-tight">Wash the dishes</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-xs font-semibold text-on-surface-variant bg-surface-container px-2 py-0.5 rounded">Daily Habit</span>
+<span class="text-xs font-bold text-primary-container">+20 XP</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-2 bg-white/50 px-3 py-1.5 rounded-full border border-outline-variant/10">
+<img class="w-6 h-6 rounded-full object-cover" data-alt="User avatar small" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCQYCuRUD2MjaFwM3RpX3oOu0Vr4B9K4x6Q7WCeAgEOA-mhGnMdNHlk5tbGurFOmc05cy_ro_HcestveQfxtU_-OuGD-2tdPksYDhi4p-g4Jn91RUTF63t3oKfxfMm7nn1lCDD6ct1hkXd_0BIOC3B7jWoe1zQO9eSDOhHdCRTvotsTEqFDMeFIgKeR9SeCtZEOUhZ4n8U5h5uAIG0KsAz5utI111BKa4X27T_PPmbVsNSha_rKBiNbBQoHZsoz83X42CP4zf6h75R"/>
+<span class="text-xs font-bold">Alex</span>
+</div>
+<button class="w-8 h-8 rounded-full border-2 border-primary-container flex items-center justify-center hover:bg-primary-container/10">
+<div class="w-4 h-4 rounded-full"></div>
+</button>
+</div>
+</div>
+<!-- Task Card 2 -->
+<div class="bg-surface-container-low p-5 rounded-lg flex items-center gap-5 group hover:bg-surface-container transition-all active:scale-[0.98]">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl" data-icon="cleaning_services">cleaning_services</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-lg leading-tight">Clean the room</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-xs font-semibold text-on-surface-variant bg-surface-container px-2 py-0.5 rounded">Weekend Special</span>
+<span class="text-xs font-bold text-primary-container">+50 XP</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-2 bg-white/50 px-3 py-1.5 rounded-full border border-outline-variant/10">
+<img class="w-6 h-6 rounded-full object-cover" data-alt="User avatar small" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuaUqJxzdmLuUEEqgTI4kIKHzYh6iiF3M43QoxOGJ8AMm8kdxCxcq9M8t8vh_0Bx2anBvssPVsukw_zZAAmpY8q7emy9oQN7nO6OmbcE1eGPuz0jHSOvG6_TgxOeG7lARbnQdMQljQFDNu8okXMSoT1GWg-Haze1SeYoxu_TQDfTWnarISiZL743FiJ8FGwpDMYKjjVosNc1mOmGfIcKJP9-UKiPqQheSbrD455fki70mUbGHkN6aFPDG50ztoR9sAFh2GQROY1c0V"/>
+<span class="text-xs font-bold">Jordan</span>
+</div>
+<button class="w-8 h-8 rounded-full border-2 border-primary-container flex items-center justify-center hover:bg-primary-container/10">
+<div class="w-4 h-4 rounded-full"></div>
+</button>
+</div>
+</div>
+<!-- Task Card 3 -->
+<div class="bg-surface-container-low p-5 rounded-lg flex items-center gap-5 group hover:bg-surface-container transition-all active:scale-[0.98]">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl" data-icon="potted_plant">potted_plant</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-lg leading-tight">Water the plants</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-xs font-semibold text-on-surface-variant bg-surface-container px-2 py-0.5 rounded">Every 2 Days</span>
+<span class="text-xs font-bold text-primary-container">+15 XP</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-2 bg-white/50 px-3 py-1.5 rounded-full border border-outline-variant/10">
+<img class="w-6 h-6 rounded-full object-cover" data-alt="User avatar small" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7FrDeyE3SEgPKULZvKb0wdoubFi9XDhQD5Bc3mdrwnLs3mNx0g2e00uj1T3AjYwUAdajFZZDYVQKc0sxvCy5TW7cCf929RiGshRZ8StYlZlGCYoIR0iLIASiPAJHmMq3r9vwhHj3Ow1pLiqUU9mC4uAFwUEgFWh0dynBl31-ptSmtuuHFagCnLd6GGtLaj1g52RWfkZOhvjcF76gqQf_rQEo2RcHvOjJJ5FRSKocxJLWiKHBxZmPs5Kh-qGleszVvkWylmeIxJ9KR"/>
+<span class="text-xs font-bold">Mia</span>
+</div>
+<button class="w-8 h-8 rounded-full border-2 border-primary-container flex items-center justify-center hover:bg-primary-container/10">
+<div class="w-4 h-4 rounded-full"></div>
+</button>
+</div>
+</div>
+</div>
+<!-- Bento Side Column: Completed & Badges -->
+<div class="lg:col-span-4 space-y-6">
+<!-- Achievement Card -->
+<div class="bg-gradient-to-br from-secondary to-on-secondary-fixed-variant p-6 rounded-lg text-white relative overflow-hidden">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-4xl mb-4 filled-icon" style="font-variation-settings: 'FILL' 1;">emoji_events</span>
+<h3 class="text-xl font-bold mb-1">Super Janitor</h3>
+<p class="text-on-secondary text-sm mb-4">Jordan is leading the cleaning streak!</p>
+<div class="h-2 w-full bg-white/20 rounded-full">
+<div class="h-full bg-tertiary-fixed w-3/4 rounded-full"></div>
+</div>
+<p class="mt-2 text-xs font-bold opacity-80 uppercase tracking-wider">Level 4 Hearthkeeper</p>
+</div>
+<div class="absolute -right-4 -bottom-4 opacity-10">
+<span class="material-symbols-outlined text-[120px]" data-icon="auto_awesome">auto_awesome</span>
+</div>
+</div>
+<!-- Completed Tasks Feed -->
+<div class="bg-white/40 backdrop-blur-sm p-6 rounded-lg border border-surface-container-highest">
+<h3 class="font-bold text-lg mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary" data-icon="verified">verified</span>
+                        Recently Restored
+                    </h3>
+<div class="space-y-4">
+<div class="flex items-center gap-3 opacity-60">
+<div class="w-8 h-8 rounded-full bg-tertiary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-sm text-on-tertiary-container filled-icon" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div class="text-sm">
+<span class="font-bold">Sam</span> took out the trash
+                                <div class="text-[10px] uppercase font-bold text-on-surface-variant">15 min ago</div>
+</div>
+</div>
+<div class="flex items-center gap-3 opacity-60">
+<div class="w-8 h-8 rounded-full bg-tertiary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-sm text-on-tertiary-container filled-icon" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div class="text-sm">
+<span class="font-bold">Alex</span> vacuumed the hall
+                                <div class="text-[10px] uppercase font-bold text-on-surface-variant">2 hours ago</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- FAB: Add Task -->
+<button class="fixed bottom-24 right-6 w-16 h-16 bg-gradient-to-br from-primary to-primary-container text-white rounded-full shadow-lg flex items-center justify-center hover:scale-110 active:scale-90 transition-all z-50">
+<span class="material-symbols-outlined text-3xl" data-icon="add_task">add_task</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 bg-white/80 dark:bg-stone-900/80 backdrop-blur-md rounded-t-[3rem] shadow-[0_-8px_32px_rgba(73,38,4,0.06)]">
+<a class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full transition-transform active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Dashboard</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#974300] to-[#f98c49] text-white rounded-full px-6 py-2 transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined filled-icon" data-icon="checklist" style="font-variation-settings: 'FILL' 1;">checklist</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Tasks</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full transition-transform active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Calendar</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full transition-transform active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_basket">shopping_basket</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Groceries</span>
+</a>
+</nav>
+</body></html>
+
+<!-- House Maintenance Tasks -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Our Hearth - Family Calendar</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-container": "#f98c49",
+              "background": "#fff4ef",
+              "on-secondary-fixed-variant": "#005291",
+              "on-surface-variant": "#7e522c",
+              "secondary-dim": "#005190",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#ffede3",
+              "on-secondary": "#edf3ff",
+              "primary": "#974300",
+              "inverse-on-surface": "#c79266",
+              "secondary-fixed-dim": "#9dc6ff",
+              "on-primary-fixed-variant": "#572400",
+              "on-secondary-fixed": "#003561",
+              "on-tertiary": "#c5ffe7",
+              "secondary-container": "#b6d4ff",
+              "error-container": "#f95630",
+              "surface-variant": "#ffd5b6",
+              "surface-container-high": "#ffdcc3",
+              "on-primary": "#fff0e9",
+              "primary-fixed-dim": "#e87f3d",
+              "primary-fixed": "#f98c49",
+              "on-error": "#ffefec",
+              "tertiary-fixed": "#76f0c7",
+              "surface-container-highest": "#ffd5b6",
+              "on-tertiary-container": "#005843",
+              "secondary": "#005da4",
+              "surface-container": "#ffe3d0",
+              "secondary-fixed": "#b6d4ff",
+              "primary-dim": "#843a00",
+              "on-tertiary-fixed-variant": "#00624b",
+              "tertiary-container": "#76f0c7",
+              "on-primary-fixed": "#1a0600",
+              "on-tertiary-fixed": "#004332",
+              "error-dim": "#b92902",
+              "on-secondary-container": "#004982",
+              "surface-tint": "#974300",
+              "tertiary-fixed-dim": "#67e1ba",
+              "surface-bright": "#fff4ef",
+              "inverse-primary": "#f98c49",
+              "outline": "#9d6c44",
+              "inverse-surface": "#1b0a00",
+              "on-background": "#492604",
+              "on-primary-container": "#491d00",
+              "tertiary": "#006850",
+              "on-surface": "#492604",
+              "surface-dim": "#ffcaa1",
+              "outline-variant": "#d9a175",
+              "error": "#b02500",
+              "surface": "#fff4ef",
+              "tertiary-dim": "#005b46",
+              "on-error-container": "#520c00"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background min-h-screen pb-24">
+<!-- TopAppBar -->
+<nav class="w-full top-0 px-6 py-4 bg-[#fff4ef] dark:bg-stone-950 flex justify-between items-center w-full max-w-screen-xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container">
+<img alt="Family group photo" class="w-full h-full object-cover" data-alt="Happy family laughing together in nature" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9xoITL6ZRH22ynUwm00VRg-VO1Ng1Wkt-AbytSKMNx_Bwxg5yrqSUUvOqFFhJS6nh_O0bBP2zp2HN9rmoe6APH9zOWVXiNgr_6Uurpy7UxB5Fen_HMznAcoolebWm3740aGGiSz7eRqjpWVl3zfLKxdO2EdcU4HaLXbpaBRSW7IuFYzwJYbMeW_1-5WJg_x8rfFEkmJxshrUSo0q40j6hz9iP8Q1TXuCKlSXxq92jdMBBFi9r-TFlRUyRI_jif98Sk0GNvi8vo7pD"/>
+</div>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold text-2xl tracking-tight text-[#974300] dark:text-[#f98c49]">Our Hearth</h1>
+</div>
+<button class="text-[#974300] dark:text-[#f98c49] hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined text-3xl">group_add</span>
+</button>
+</nav>
+<!-- Main Content: Weekly Calendar View -->
+<main class="max-w-screen-xl mx-auto px-6 mt-4">
+<!-- Today Header & Date Navigation -->
+<header class="mb-8 flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<p class="text-on-surface-variant font-medium tracking-wide uppercase text-xs mb-1">Today is Monday</p>
+<h2 class="text-4xl font-extrabold tracking-tight text-on-surface">September 12</h2>
+</div>
+<div class="flex gap-2 bg-surface-container-low p-2 rounded-xl">
+<button class="w-12 h-12 flex items-center justify-center rounded-lg bg-surface-container-highest text-on-surface">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="px-6 h-12 flex items-center justify-center rounded-lg bg-surface-container-highest text-on-surface font-bold">
+                    This Week
+                </button>
+<button class="w-12 h-12 flex items-center justify-center rounded-lg bg-surface-container-highest text-on-surface">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</header>
+<!-- Family Member Halo Filter (Signature Component) -->
+<section class="flex gap-4 overflow-x-auto pb-6 no-scrollbar">
+<div class="relative flex-shrink-0 flex flex-col items-center gap-2">
+<div class="absolute inset-0 bg-secondary-fixed-dim blur-xl opacity-20 scale-150 rounded-full"></div>
+<div class="relative w-16 h-16 rounded-full border-4 border-primary p-0.5">
+<img alt="Mom" class="w-full h-full object-cover rounded-full" data-alt="Portrait of a smiling woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeL04vW1rAK-tUJ9ohRhS2efaTXJanYjQYATjh-zA14ajJA8WHE_EdBOGcS3RJvoI8kTs9gImhSn3b6dbyXarH3bbEnRO2F6CIzDCjXyTPfZEd9U5Zss9U5iATA_w2h4qHZPaiyuZb6mqZaX5u2wq2fGkxSz7Ls8xs33H6B6SjtfV_geCwhcMJ96vwPjvASqpvroMBO0dyuwFTPfuKG6dzZz09Ybey3idwS66s0MniTb7cVASD-wtegkPESBVvvy1HiaZJE-V_5GSD"/>
+</div>
+<span class="text-xs font-bold text-primary">Everyone</span>
+</div>
+<div class="flex-shrink-0 flex flex-col items-center gap-2 opacity-60">
+<div class="w-16 h-16 rounded-full p-0.5">
+<img alt="Dad" class="w-full h-full object-cover rounded-full" data-alt="Portrait of a smiling man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY-B21UB_QSuzVf3O5PX7tbVtyzeFMokfoVpqg3OLUOA9KLfEUVL7RhnFjZVColFBa584zEdOi7PNV01JHbvyPg-wkZbP5N6w0jWZJX5bL15fORXjIcXZBdJUHjSMYhyLWoglXZAjtHBNuADjWjEljAeIZ7ewK8V3hgnbZFpQFJnvlcUt3WPqZvKSimLkx1Zb5VsMOVC3kVNK0Qj9pvXf_RYiCVzuKLk5ibEfqFnkjgRyyP5LjdtWpxRP3t8GUhyV95j20yTItNbDc"/>
+</div>
+<span class="text-xs font-bold">Dad</span>
+</div>
+<div class="flex-shrink-0 flex flex-col items-center gap-2 opacity-60">
+<div class="w-16 h-16 rounded-full p-0.5">
+<img alt="Leo" class="w-full h-full object-cover rounded-full" data-alt="Cheerful young boy smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZzE04ttQcn0Uzm7tX8U7qrOUuHdE2hXyHXz5uzthnEP8ydK-MnAOV1OeiA8uLz9N_E1eGZeDmgHpZasr5HBhbQHdu8aUkOnmYg78a-E8mbtc2WBwVDka8lu0x5zhQMQNjnKZO5A4TT7Zo17hGJOekpMKfEVA9Sip1FrjM23XpOJA76Gj7F2zk-AVsqexglS10VZ2m6fk3nOqJG_iBSA_Wd-pNnMW1sM7etSxAEtn8zsUl3Eu8VqSAJeCr6iWfuCZ_8NLNtoF6kJH_"/>
+</div>
+<span class="text-xs font-bold">Leo</span>
+</div>
+<div class="flex-shrink-0 flex flex-col items-center gap-2 opacity-60">
+<div class="w-16 h-16 rounded-full p-0.5">
+<img alt="Mia" class="w-full h-full object-cover rounded-full" data-alt="Young girl with braided hair" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaV8OdSg1Si5G4ylVE0DJjgLGAoWH4A3l1UuAwHmG5LUetCsUZmm_FKrOctAE7JOlpapru6DcZELkohSZLzEpFbW4NpdPmINizM5ZgO8QKVDGiwJBTbJZEwOUdvQfbsKQyEdmU_URMVPA8RMzNpkf6THDnnOW_eIIFXaPQc_gcZ5-gwdAE0udPgyxt07pDv09kavVpBW9DT522bJU9abF79RqQoGSzj5A0hMyUPOr6HBG2ZVYVpNV4IPnXrqitUAYMZlJmI4giUSCu"/>
+</div>
+<span class="text-xs font-bold">Mia</span>
+</div>
+</section>
+<!-- Weekly Bento Calendar Grid -->
+<div class="grid grid-cols-1 md:grid-cols-7 gap-4">
+<!-- Monday (Active/Today) -->
+<div class="md:col-span-2 bg-surface-container rounded-lg p-6 flex flex-col gap-4 ring-2 ring-primary">
+<div class="flex justify-between items-center">
+<h3 class="text-2xl font-black italic text-primary">Monday</h3>
+<span class="bg-primary text-white text-[10px] px-2 py-1 rounded-full uppercase tracking-tighter">Today</span>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Event Block: Mom -->
+<div class="bg-secondary-container p-4 rounded-lg flex flex-col gap-1 border-l-8 border-secondary">
+<span class="text-[10px] font-bold text-on-secondary-container tracking-widest uppercase">09:00 AM • MOM</span>
+<h4 class="font-bold text-on-secondary-container">Client Meeting</h4>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="text-xs">Zoom Call</span>
+</div>
+</div>
+<!-- Event Block: Leo Soccer -->
+<div class="bg-surface-container-highest p-4 rounded-lg flex flex-col gap-1 border-l-8 border-primary">
+<span class="text-[10px] font-bold text-primary tracking-widest uppercase">04:30 PM • LEO</span>
+<h4 class="font-bold text-on-surface">Soccer Practice ⚽</h4>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="text-xs">Central Park Field B</span>
+</div>
+</div>
+<!-- Event Block: Family Dinner -->
+<div class="bg-tertiary-container p-4 rounded-lg flex flex-col gap-1 border-l-8 border-tertiary">
+<span class="text-[10px] font-bold text-on-tertiary-container tracking-widest uppercase">07:00 PM • FAMILY</span>
+<h4 class="font-bold text-on-tertiary-container">Taco Night 🌮</h4>
+<span class="text-xs">At home</span>
+</div>
+</div>
+</div>
+<!-- Tuesday -->
+<div class="bg-surface-container-low rounded-lg p-5 flex flex-col gap-4">
+<h3 class="text-xl font-bold text-on-surface-variant">Tuesday</h3>
+<div class="flex flex-col gap-2">
+<div class="bg-surface-container-highest p-3 rounded-md border-l-4 border-primary">
+<p class="text-[9px] font-bold text-primary">03:00 PM • MIA</p>
+<p class="text-sm font-bold">Art Class 🎨</p>
+</div>
+<div class="bg-secondary-container p-3 rounded-md border-l-4 border-secondary">
+<p class="text-[9px] font-bold text-secondary">06:00 PM • DAD</p>
+<p class="text-sm font-bold">Yoga Flow</p>
+</div>
+</div>
+</div>
+<!-- Wednesday -->
+<div class="bg-surface-container-low rounded-lg p-5 flex flex-col gap-4">
+<h3 class="text-xl font-bold text-on-surface-variant">Wednesday</h3>
+<div class="flex flex-col gap-2">
+<div class="bg-surface-container-highest p-3 rounded-md border-l-4 border-primary">
+<p class="text-[9px] font-bold text-primary">04:30 PM • LEO</p>
+<p class="text-sm font-bold">Piano 🎹</p>
+</div>
+</div>
+</div>
+<!-- Thursday -->
+<div class="bg-surface-container-low rounded-lg p-5 flex flex-col gap-4">
+<h3 class="text-xl font-bold text-on-surface-variant">Thursday</h3>
+<div class="flex flex-col gap-2">
+<div class="bg-surface-container-highest p-3 rounded-md border-l-4 border-primary">
+<p class="text-[9px] font-bold text-primary">05:00 PM • MIA</p>
+<p class="text-sm font-bold">Swimming 🏊‍♀️</p>
+</div>
+</div>
+</div>
+<!-- Friday (Bento style wide) -->
+<div class="md:col-span-2 bg-surface-container-low rounded-lg p-5 flex flex-col gap-4">
+<h3 class="text-xl font-bold text-on-surface-variant">Friday</h3>
+<div class="grid grid-cols-1 gap-2">
+<div class="bg-tertiary-container p-3 rounded-md border-l-4 border-tertiary flex justify-between items-center">
+<div>
+<p class="text-[9px] font-bold text-tertiary">06:30 PM • FAMILY</p>
+<p class="text-sm font-bold">Movie Night 🍿</p>
+</div>
+<span class="material-symbols-outlined text-tertiary">movie</span>
+</div>
+</div>
+</div>
+<!-- Weekend (Sat/Sun combined) -->
+<div class="md:col-span-7 mt-2 grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-surface-container-highest/40 p-5 rounded-lg border-2 border-dashed border-outline-variant/30 flex justify-between items-center">
+<div class="flex flex-col">
+<span class="text-lg font-bold">Saturday</span>
+<span class="text-sm opacity-60">No events scheduled yet</span>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="bg-surface-container-highest/40 p-5 rounded-lg border-2 border-dashed border-outline-variant/30 flex justify-between items-center">
+<div class="flex flex-col">
+<span class="text-lg font-bold">Sunday</span>
+<span class="text-sm opacity-60">Grandma's Visit (TBD)</span>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Contextual FAB -->
+<button class="fixed bottom-24 right-6 w-16 h-16 rounded-full bg-gradient-to-br from-[#974300] to-[#f98c49] text-white shadow-xl flex items-center justify-center active:scale-90 transition-transform duration-300 z-50">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 bg-white/80 dark:bg-stone-900/80 backdrop-blur-md fixed bottom-0 w-full rounded-t-[3rem] pb-safe shadow-[0_-8px_32px_rgba(73,38,4,0.06)]">
+<div class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full active:scale-90 transition-transform duration-300">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Dashboard</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full active:scale-90 transition-transform duration-300">
+<span class="material-symbols-outlined">checklist</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Tasks</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-gradient-to-br from-[#974300] to-[#f98c49] text-white rounded-full px-6 py-2 transition-all active:scale-90 transition-transform duration-300">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Calendar</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full active:scale-90 transition-transform duration-300">
+<span class="material-symbols-outlined">shopping_basket</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Groceries</span>
+</div>
+</nav>
+</body></html>
+
+<!-- Family Calendar -->
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Groceries - Our Hearth</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-container": "#f98c49",
+              "background": "#fff4ef",
+              "on-secondary-fixed-variant": "#005291",
+              "on-surface-variant": "#7e522c",
+              "secondary-dim": "#005190",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#ffede3",
+              "on-secondary": "#edf3ff",
+              "primary": "#974300",
+              "inverse-on-surface": "#c79266",
+              "secondary-fixed-dim": "#9dc6ff",
+              "on-primary-fixed-variant": "#572400",
+              "on-secondary-fixed": "#003561",
+              "on-tertiary": "#c5ffe7",
+              "secondary-container": "#b6d4ff",
+              "error-container": "#f95630",
+              "surface-variant": "#ffd5b6",
+              "surface-container-high": "#ffdcc3",
+              "on-primary": "#fff0e9",
+              "primary-fixed-dim": "#e87f3d",
+              "primary-fixed": "#f98c49",
+              "on-error": "#ffefec",
+              "tertiary-fixed": "#76f0c7",
+              "surface-container-highest": "#ffd5b6",
+              "on-tertiary-container": "#005843",
+              "secondary": "#005da4",
+              "surface-container": "#ffe3d0",
+              "secondary-fixed": "#b6d4ff",
+              "primary-dim": "#843a00",
+              "on-tertiary-fixed-variant": "#00624b",
+              "tertiary-container": "#76f0c7",
+              "on-primary-fixed": "#1a0600",
+              "on-tertiary-fixed": "#004332",
+              "error-dim": "#b92902",
+              "on-secondary-container": "#004982",
+              "surface-tint": "#974300",
+              "tertiary-fixed-dim": "#67e1ba",
+              "surface-bright": "#fff4ef",
+              "inverse-primary": "#f98c49",
+              "outline": "#9d6c44",
+              "inverse-surface": "#1b0a00",
+              "on-background": "#492604",
+              "on-primary-container": "#491d00",
+              "tertiary": "#006850",
+              "on-surface": "#492604",
+              "surface-dim": "#ffcaa1",
+              "outline-variant": "#d9a175",
+              "error": "#b02500",
+              "surface": "#fff4ef",
+              "tertiary-dim": "#005b46",
+              "on-error-container": "#520c00"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #fff4ef;
+            color: #492604;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen pb-32">
+<!-- TopAppBar -->
+<nav class="bg-[#fff4ef] dark:bg-stone-950 w-full top-0 px-6 py-4 flex justify-between items-center w-full max-w-screen-xl mx-auto z-50 sticky">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Happy family laughing together in kitchen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8UKhGoxlXmVfntUxJB8u0dQBizdHdqQkPJ9lhcIlTNdnEozV9zxSu-F6F9fbfSkoLp38ixGJunNrSb12PC5JZKo0KxtIPWcg9xITNB4AK-zwi5yHrAcpMt1LaUjR24ODTX_8kTKl7Hj3TBheLOQm40kwJql14LWO-cliZ-jql7cgpw8BfE5-S-Ytr0G06IiKNPLAZNm60RZXGu5KETuFXH3hnTUoeGIvrrDedKeiFVlZcwcR0FTy9pULpO8FFJYEZESYMgfjC5R7s"/>
+</div>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold text-2xl tracking-tight text-[#974300] dark:text-[#f98c49]">Our Hearth</h1>
+</div>
+<button class="hover:opacity-80 transition-opacity active:scale-95 duration-200 text-[#974300] dark:text-[#f98c49]">
+<span class="material-symbols-outlined" data-icon="group_add">group_add</span>
+</button>
+</nav>
+<main class="max-w-screen-md mx-auto px-4 mt-4 space-y-8">
+<!-- Shopping List Header -->
+<header class="flex justify-between items-end">
+<div>
+<p class="text-on-surface-variant font-semibold tracking-wide uppercase text-[0.65rem] mb-1">Weekly Essentials</p>
+<h2 class="text-4xl font-extrabold tracking-tight text-on-surface">Groceries</h2>
+</div>
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-background bg-secondary-container flex items-center justify-center text-[10px] font-bold text-on-secondary-container">MJ</div>
+<div class="w-8 h-8 rounded-full border-2 border-background bg-tertiary-container flex items-center justify-center text-[10px] font-bold text-on-tertiary-container">RK</div>
+<div class="w-8 h-8 rounded-full border-2 border-background bg-primary-fixed flex items-center justify-center text-[10px] font-bold text-on-primary-fixed">+2</div>
+</div>
+</header>
+<!-- Category: Produce -->
+<section class="space-y-4">
+<h3 class="flex items-center gap-2 px-2">
+<span class="material-symbols-outlined text-primary scale-75" data-icon="eco">eco</span>
+<span class="font-bold text-on-surface text-lg">Produce</span>
+</h3>
+<div class="bg-surface-container-low rounded-lg p-2 space-y-1">
+<!-- List Item -->
+<div class="bg-surface-container-lowest rounded-md p-4 flex items-center justify-between group hover:bg-surface-container transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-6 h-6 rounded-full border-2 border-primary/20 flex items-center justify-center group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-primary text-[16px] opacity-0 group-hover:opacity-100" data-icon="check">check</span>
+</div>
+<span class="font-medium text-on-surface">Organic Honeycrisp Apples</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant/60">Mom</span>
+<div class="w-6 h-6 rounded-full bg-secondary-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a smiling middle-aged woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC68GFxEF8bI5WfFvsxgw7mjYPQYRXiku47WZ6BQ7J6l6KSSmhWPth4-vxShpmxDMr-GJu_4lQlNSTwZsRnEsgZXtfcOsJHKtR7ptUddK-L776lEs9WVzcyDh6WBtUIycbzIQuu3udNazZdS9kPQmQQi-jwjNJ4qXfwCNGVmBDl0DWCjZ7DGtF8KeMbR95OX8rRAwvSj-6j9G4XnJowOvr0SHFNQ9N02rNflrOpB7ZyDYjVYacpnEjp7sZ-TtlRbmUuIO_iDyyKJaZl"/>
+</div>
+</div>
+</div>
+<!-- Checked Item -->
+<div class="bg-surface-container-low/50 rounded-md p-4 flex items-center justify-between opacity-60">
+<div class="flex items-center gap-4">
+<div class="w-6 h-6 rounded-full bg-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-[16px]" data-icon="check" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<span class="font-medium text-on-surface line-through">Baby Spinach</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant/60">Dad</span>
+<div class="w-6 h-6 rounded-full bg-tertiary-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a friendly middle-aged man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBflifEyqAvTKEANUAMCpcuEv1bbDaoMgDEDU14QYYqn6OUnb8deJn9zEjjsmElV-Nqic56IGEwniMH5D4OgX3NhDKLwVuIw67dH9gBGfIc8vrayE9vbj6N14FgACoOwwrDWWI4ZNXrm7hFqnI32y3ek9m_x8V-pTi6kx9FKQgU3ip5ouAwjOMfKOsZSuEIG2-4wifHEV9zAU_-wdWmQ_Krx591pKO-HMd6hPhAEg_fuwK4G33NH4NswOvHyZNI-STk3d8xuQDejewz"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Dairy -->
+<section class="space-y-4">
+<h3 class="flex items-center gap-2 px-2">
+<span class="material-symbols-outlined text-primary scale-75" data-icon="egg_alt">egg_alt</span>
+<span class="font-bold text-on-surface text-lg">Dairy</span>
+</h3>
+<div class="bg-surface-container-low rounded-lg p-2 space-y-1">
+<div class="bg-surface-container-lowest rounded-md p-4 flex items-center justify-between group hover:bg-surface-container transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-6 h-6 rounded-full border-2 border-primary/20 flex items-center justify-center group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-primary text-[16px] opacity-0 group-hover:opacity-100" data-icon="check">check</span>
+</div>
+<span class="font-medium text-on-surface">Oat Milk (Extra Creamy)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant/60">Leo</span>
+<div class="w-6 h-6 rounded-full bg-primary-fixed overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a young teenage boy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqpcn0HPm4WWRcNvJsWfaBkZMGtsNZlbAsO6eojcr9xJHT08ldn8hMKVa2yh8sB5LgSREs05FcCg_RI046DfNfB0fKkSvSjJoiUMs8RDtXKJ5J82PPSrFeKQjZ28RrdoPA8Pq8NT_Zhz8SsdMNyXfhkuTFhxaR2RA54noWvlDS9uDOUghWM83pTebKILzlZRrE2oR4p8R_vYBVJZqEweSPIhqAWwP8ua8vapNwAR7e4MMsGHRJ_ySLlwxHfiixciOe9hepXGGZ6l7-"/>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-md p-4 flex items-center justify-between group hover:bg-surface-container transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-6 h-6 rounded-full border-2 border-primary/20 flex items-center justify-center group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-primary text-[16px] opacity-0 group-hover:opacity-100" data-icon="check">check</span>
+</div>
+<span class="font-medium text-on-surface">Greek Yogurt (Plain)</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant/60">Mom</span>
+<div class="w-6 h-6 rounded-full bg-secondary-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a smiling middle-aged woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHk7YZoM3Ld_O_ox9qw7_GSRnDrMxz2gMUsiS0X74aQaa86Q3J2A4O397-K_Kv0pAO2BVmlJEQU0RG3P5NKQNkqS9PqCwHuDo-J8e75TVTyVUaJF1DPt4Y2uqsYgBBp7HmoChCUK_KizSEsx8Ad286WYzWTDemLR_vMvfb_-sEG4pMLu9BmXmGCpdzFoyhtg77Lv9WNkwCyxnEdISFHcfkPsHD4CbR3jlPmbG0c7Dk46fycdRXknOr234R42GhVJwgLjiaKstvYZDq"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Pantry -->
+<section class="space-y-4">
+<h3 class="flex items-center gap-2 px-2">
+<span class="material-symbols-outlined text-primary scale-75" data-icon="inventory_2">inventory_2</span>
+<span class="font-bold text-on-surface text-lg">Pantry</span>
+</h3>
+<div class="bg-surface-container-low rounded-lg p-2 space-y-1">
+<div class="bg-surface-container-lowest rounded-md p-4 flex items-center justify-between group hover:bg-surface-container transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-6 h-6 rounded-full border-2 border-primary/20 flex items-center justify-center group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-primary text-[16px] opacity-0 group-hover:opacity-100" data-icon="check">check</span>
+</div>
+<span class="font-medium text-on-surface">Sourdough Bread</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant/60">Dad</span>
+<div class="w-6 h-6 rounded-full bg-tertiary-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a friendly middle-aged man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB71J4L0W-34HZufD1QcogtL0uRPmZ6tVWugpx4JaPSDkM3mZbNAERh36d1ThnXYb3mJjULv15Qphi4rvFYnKaU-eiUCl5gPnMTH9LYbKyJUSCID41gbjIYaIAddhnwvD9wjEkfwccMLYn3TjGiCXdM80lRpC4sBWgaqv4pEZFKYXbxVtAMCIOrTwyds_OIk7Cr5KYGuxdB8s-uyabN68izkecgdi-UXC3WBP4_DKcRE-e0mCSiVMc8ZrzA2Nx8Nr5KvFe9N2pOnPKs"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating Quick Add Bar -->
+<div class="fixed bottom-24 left-0 w-full px-4 z-40 pointer-events-none">
+<div class="max-w-screen-md mx-auto pointer-events-auto">
+<div class="bg-surface-container-lowest shadow-[0_8px_32px_rgba(73,38,4,0.12)] rounded-full p-2 flex items-center gap-3 backdrop-blur-xl border border-white/20">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-white shrink-0">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</div>
+<input class="w-full bg-transparent border-none focus:ring-0 text-on-surface font-medium placeholder:text-on-surface-variant/40" placeholder="Add an item to the hearth..." type="text"/>
+<div class="px-4 py-2 bg-surface-container-low rounded-full flex items-center gap-2 shrink-0">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="category">category</span>
+<span class="text-xs font-bold text-on-surface-variant">Pantry</span>
+</div>
+</div>
+</div>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 bg-white/80 dark:bg-stone-900/80 backdrop-blur-md rounded-t-[3rem] shadow-[0_-8px_32px_rgba(73,38,4,0.06)] pb-safe">
+<!-- Dashboard -->
+<a class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full active:scale-90 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Dashboard</span>
+</a>
+<!-- Tasks -->
+<a class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full active:scale-90 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="checklist">checklist</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Tasks</span>
+</a>
+<!-- Calendar -->
+<a class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full active:scale-90 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Calendar</span>
+</a>
+<!-- Groceries (Active) -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#974300] to-[#f98c49] text-white rounded-full px-6 py-2 transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_basket" style="font-variation-settings: 'FILL' 1;">shopping_basket</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Groceries</span>
+</a>
+</nav>
+</body></html>
+
+<!-- Shared Grocery List -->
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="he"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>משימות הבית - המדורה שלנו</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-container": "#f98c49",
+              "background": "#fff4ef",
+              "on-secondary-fixed-variant": "#005291",
+              "on-surface-variant": "#7e522c",
+              "secondary-dim": "#005190",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#ffede3",
+              "on-secondary": "#edf3ff",
+              "primary": "#974300",
+              "inverse-on-surface": "#c79266",
+              "secondary-fixed-dim": "#9dc6ff",
+              "on-primary-fixed-variant": "#572400",
+              "on-secondary-fixed": "#003561",
+              "on-tertiary": "#c5ffe7",
+              "secondary-container": "#b6d4ff",
+              "error-container": "#f95630",
+              "surface-variant": "#ffd5b6",
+              "surface-container-high": "#ffdcc3",
+              "on-primary": "#fff0e9",
+              "primary-fixed-dim": "#e87f3d",
+              "primary-fixed": "#f98c49",
+              "on-error": "#ffefec",
+              "tertiary-fixed": "#76f0c7",
+              "surface-container-highest": "#ffd5b6",
+              "on-tertiary-container": "#005843",
+              "secondary": "#005da4",
+              "surface-container": "#ffe3d0",
+              "secondary-fixed": "#b6d4ff",
+              "primary-dim": "#843a00",
+              "on-tertiary-fixed-variant": "#00624b",
+              "tertiary-container": "#76f0c7",
+              "on-primary-fixed": "#1a0600",
+              "on-tertiary-fixed": "#004332",
+              "error-dim": "#b92902",
+              "on-secondary-container": "#004982",
+              "surface-tint": "#974300",
+              "tertiary-fixed-dim": "#67e1ba",
+              "surface-bright": "#fff4ef",
+              "inverse-primary": "#f98c49",
+              "outline": "#9d6c44",
+              "inverse-surface": "#1b0a00",
+              "on-background": "#492604",
+              "on-primary-container": "#491d00",
+              "tertiary": "#006850",
+              "on-surface": "#492604",
+              "surface-dim": "#ffcaa1",
+              "outline-variant": "#d9a175",
+              "error": "#b02500",
+              "surface": "#fff4ef",
+              "tertiary-dim": "#005b46",
+              "on-error-container": "#520c00"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #fff4ef; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .filled-icon {
+            font-variation-settings: 'FILL' 1;
+        }
+        .asymmetric-card {
+            border-radius: 2rem 3rem 2rem 2rem;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-[#fff4ef] dark:bg-stone-950 w-full top-0 px-6 py-4 sticky z-50">
+<div class="flex justify-between items-center w-full max-w-screen-xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="absolute inset-0 bg-secondary-fixed-dim blur-xl opacity-40 rounded-full"></div>
+<img alt="תמונה משפחתית" class="w-10 h-10 rounded-full object-cover relative z-10 border-2 border-surface-container-highest" data-alt="דיוקן משפחתי שמח בגינה" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCn2kZmqti1t0MEKyMMM-24OQy809WQdJoHceXNUrb4N-Xcakphusd5fGaYd5Uvvr4IjoEyRhGEllUI_Q1QfHw2pOIb5WUXzoSgyH5dbGWkUHdP9vT5-AoGHfyD2rzHLSWg-0RuCqL69Vs7b8dSkomkkv_29mb0qmY--d9-IQT6-NbaPXgDtZ9zlD7yOs87cS0kPA3Gbuc5J3B7_ePKdwsPcQIyzQYqEvEBzsEaVnkLXgHS8MI8Mz1wjCNIJAgArbzgFGT1w0oMRj5"/>
+</div>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold text-2xl tracking-tight text-[#974300] dark:text-[#f98c49]">המדורה שלנו</h1>
+</div>
+<button class="hover:opacity-80 transition-opacity active:scale-95 duration-200 text-[#974300] dark:text-[#f98c49]">
+<span class="material-symbols-outlined text-3xl" data-icon="group_add">group_add</span>
+</button>
+</div>
+</header>
+<main class="max-w-screen-xl mx-auto px-6 mt-8">
+<!-- Hero / Progress Section -->
+<section class="mb-10">
+<div class="bg-surface-container-low asymmetric-card p-8 flex flex-col md:flex-row md:items-center justify-between gap-6 overflow-hidden relative">
+<div class="relative z-10">
+<h2 class="text-display-md font-extrabold text-4xl mb-2 tracking-tight">הקצב שלנו היום</h2>
+<p class="text-on-surface-variant text-lg max-w-md">הבית חמים ונעים. 8 מתוך 12 משימות כבר הושלמו בהצלחה.</p>
+<div class="mt-6 flex gap-2">
+<span class="bg-tertiary-container text-on-tertiary-container px-6 py-2 rounded-full font-bold text-sm flex items-center gap-2">
+<span class="material-symbols-outlined filled-icon" style="font-variation-settings: 'FILL' 1;">stars</span>
+                        צברתם 420 נקודות
+                    </span>
+</div>
+</div>
+<div class="relative z-10 flex -space-x-4 space-x-reverse">
+<img class="w-16 h-16 rounded-full border-4 border-surface-container-low object-cover" data-alt="דיוקן של גבר צעיר" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIgPI_FUKzv5xQlvxCbZktiNwYGv_gYSGOXzhMZAfLOiR1g_BXtFNu3M5Oy77vZFxiE0a1Bmk7NKALv5sTT9B5id2X84hFmdl91ZM8To7Guw7jch-vly5ljHDJ78CV_07iCzWbCvz0Kyjzy3Mj0WC2hEPNb0HIttawDeYA4qz71xZXEGYo5tPBNLSQOn0Db9vieSnjix05cBDiXfaJnmKagxcwHh5VkIHDyZbZ_LCISZB-5pihIGXCdR-JmkfnYGK2MD5NNZ03Mhn0"/>
+<img class="w-16 h-16 rounded-full border-4 border-surface-container-low object-cover" data-alt="דיוקן של אישה צעירה" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBThRdGey--btSYmI9-ivAfwwzibuzgTI2pRUWbZBEWh0udvZih37-Oe0jw9nk27DeVg4sRggNGTE4FmuEnV_o3v0lnPGiyphWG3BLW6m_DmfqBPr3EwTEy7OjK1RHH5r2D04pAJ0UNdbKQX2uidlWtsNyMsegp3l_OhdpQPJ1TLBZSbymhMcidrL_eNuxa0x3tpw_sxhDQJZaDEGZfPzjohH_kF8vD6cu7SjUXmH_pC_5XZoZelRhlaj4b4geDIAACc4f9ljJBs25p"/>
+<img class="w-16 h-16 rounded-full border-4 border-surface-container-low object-cover" data-alt="דיוקן של ילד מחייך" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAjcL8Cs1ZI3Lb8aOlP-dbG7hCcCzh_CkJSSBLOwgBrTwTLULXn1eaE29m_GkJzkCDgEVv1EVNh7rlGWd3w5lxFmtPj0x9CQuhqKKc_wJ6paYPKwj2PGNycS_ajG3WFfto5cBS0Lxpoz802iRG9qQGmTku8la4kXyY2soF0_6FzUbVSiZan_fC6y-raadkKVjPg2mKXnDHD9WzU6ndFagis6i49HiPrkXRwnYzBq8gvnnyLcK7tqzW2mqAAftXnZkzZ69iYl4iwRER7"/>
+<div class="w-16 h-16 rounded-full bg-surface-container-highest border-4 border-surface-container-low flex items-center justify-center text-on-surface-variant font-bold">+2</div>
+</div>
+<!-- Background Decorative Shape -->
+<div class="absolute -left-10 -bottom-10 w-64 h-64 bg-primary-container opacity-10 rounded-full blur-3xl"></div>
+</div>
+</section>
+<!-- Filters Section -->
+<section class="mb-8">
+<div class="flex items-center gap-4 overflow-x-auto pb-2 scrollbar-hide">
+<button class="flex-shrink-0 bg-gradient-to-br from-[#974300] to-[#f98c49] text-white px-6 py-2 rounded-full font-semibold shadow-sm transition-transform active:scale-95">כולם</button>
+<button class="flex-shrink-0 bg-surface-container-low text-on-surface px-6 py-2 rounded-full font-semibold hover:bg-surface-container transition-colors">אלכס</button>
+<button class="flex-shrink-0 bg-surface-container-low text-on-surface px-6 py-2 rounded-full font-semibold hover:bg-surface-container transition-colors">ירדן</button>
+<button class="flex-shrink-0 bg-surface-container-low text-on-surface px-6 py-2 rounded-full font-semibold hover:bg-surface-container transition-colors">מיה</button>
+<button class="flex-shrink-0 bg-surface-container-low text-on-surface px-6 py-2 rounded-full font-semibold hover:bg-surface-container transition-colors">סם</button>
+</div>
+</section>
+<!-- Tasks Grid -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+<!-- Active Tasks -->
+<div class="lg:col-span-8 space-y-3">
+<div class="flex justify-between items-end px-2 mb-4">
+<h3 class="text-xl font-bold tracking-tight">תחזוקה פעילה</h3>
+<span class="text-on-surface-variant text-sm font-medium">נשארו 4</span>
+</div>
+<!-- Task Card 1 -->
+<div class="bg-surface-container-low p-5 rounded-lg flex items-center gap-5 group hover:bg-surface-container transition-all active:scale-[0.98]">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl" data-icon="flatware">flatware</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-lg leading-tight">לשטוף כלים</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-xs font-semibold text-on-surface-variant bg-surface-container px-2 py-0.5 rounded">הגלגל היומי</span>
+<span class="text-xs font-bold text-primary-container">20+ נקודות</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-2 bg-white/50 px-3 py-1.5 rounded-full border border-outline-variant/10">
+<img class="w-6 h-6 rounded-full object-cover" data-alt="אוואטר אלכס" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCQYCuRUD2MjaFwM3RpX3oOu0Vr4B9K4x6Q7WCeAgEOA-mhGnMdNHlk5tbGurFOmc05cy_ro_HcestveQfxtU_-OuGD-2tdPksYDhi4p-g4Jn91RUTF63t3oKfxfMm7nn1lCDD6ct1hkXd_0BIOC3B7jWoe1zQO9eSDOhHdCRTvotsTEqFDMeFIgKeR9SeCtZEOUhZ4n8U5h5uAIG0KsAz5utI111BKa4X27T_PPmbVsNSha_rKBiNbBQoHZsoz83X42CP4zf6h75R"/>
+<span class="text-xs font-bold">אלכס</span>
+</div>
+<button class="w-8 h-8 rounded-full border-2 border-primary-container flex items-center justify-center hover:bg-primary-container/10">
+<div class="w-4 h-4 rounded-full"></div>
+</button>
+</div>
+</div>
+<!-- Task Card 2 -->
+<div class="bg-surface-container-low p-5 rounded-lg flex items-center gap-5 group hover:bg-surface-container transition-all active:scale-[0.98]">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center text-secondary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl" data-icon="cleaning_services">cleaning_services</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-lg leading-tight">לסדר את החדר</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-xs font-semibold text-on-surface-variant bg-surface-container px-2 py-0.5 rounded">משימת סופ"ש</span>
+<span class="text-xs font-bold text-primary-container">50+ נקודות</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-2 bg-white/50 px-3 py-1.5 rounded-full border border-outline-variant/10">
+<img class="w-6 h-6 rounded-full object-cover" data-alt="אוואטר ירדן" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuaUqJxzdmLuUEEqgTI4kIKHzYh6iiF3M43QoxOGJ8AMm8kdxCxcq9M8t8vh_0Bx2anBvssPVsukw_zZAAmpY8q7emy9oQN7nO6OmbcE1eGPuz0jHSOvG6_TgxOeG7lARbnQdMQljQFDNu8okXMSoT1GWg-Haze1SeYoxu_TQDfTWnarISiZL743FiJ8FGwpDMYKjjVosNc1mOmGfIcKJP9-UKiPqQheSbrD455fki70mUbGHkN6aFPDG50ztoR9sAFh2GQROY1c0V"/>
+<span class="text-xs font-bold">ירדן</span>
+</div>
+<button class="w-8 h-8 rounded-full border-2 border-primary-container flex items-center justify-center hover:bg-primary-container/10">
+<div class="w-4 h-4 rounded-full"></div>
+</button>
+</div>
+</div>
+<!-- Task Card 3 -->
+<div class="bg-surface-container-low p-5 rounded-lg flex items-center gap-5 group hover:bg-surface-container transition-all active:scale-[0.98]">
+<div class="w-12 h-12 rounded-xl bg-surface-container-highest flex items-center justify-center text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl" data-icon="potted_plant">potted_plant</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-lg leading-tight">להשקות עציצים</h4>
+<div class="flex items-center gap-2 mt-1">
+<span class="text-xs font-semibold text-on-surface-variant bg-surface-container px-2 py-0.5 rounded">פעם ביומיים</span>
+<span class="text-xs font-bold text-primary-container">15+ נקודות</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex items-center gap-2 bg-white/50 px-3 py-1.5 rounded-full border border-outline-variant/10">
+<img class="w-6 h-6 rounded-full object-cover" data-alt="אוואטר מיה" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7FrDeyE3SEgPKULZvKb0wdoubFi9XDhQD5Bc3mdrwnLs3mNx0g2e00uj1T3AjYwUAdajFZZDYVQKc0sxvCy5TW7cCf929RiGshRZ8StYlZlGCYoIR0iLIASiPAJHmMq3r9vwhHj3Ow1pLiqUU9mC4uAFwUEgFWh0dynBl31-ptSmtuuHFagCnLd6GGtLaj1g52RWfkZOhvjcF76gqQf_rQEo2RcHvOjJJ5FRSKocxJLWiKHBxZmPs5Kh-qGleszVvkWylmeIxJ9KR"/>
+<span class="text-xs font-bold">מיה</span>
+</div>
+<button class="w-8 h-8 rounded-full border-2 border-primary-container flex items-center justify-center hover:bg-primary-container/10">
+<div class="w-4 h-4 rounded-full"></div>
+</button>
+</div>
+</div>
+</div>
+<!-- Bento Side Column: Completed & Badges -->
+<div class="lg:col-span-4 space-y-6">
+<!-- Achievement Card -->
+<div class="bg-gradient-to-br from-secondary to-on-secondary-fixed-variant p-6 rounded-lg text-white relative overflow-hidden">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-4xl mb-4 filled-icon" style="font-variation-settings: 'FILL' 1;">emoji_events</span>
+<h3 class="text-xl font-bold mb-1">תחזוקן על</h3>
+<p class="text-on-secondary text-sm mb-4">ירדן מובילה ברצף הניקיונות!</p>
+<div class="h-2 w-full bg-white/20 rounded-full">
+<div class="h-full bg-tertiary-fixed w-3/4 rounded-full"></div>
+</div>
+<p class="mt-2 text-xs font-bold opacity-80 uppercase tracking-wider">שומר הבית - שלב 4</p>
+</div>
+<div class="absolute -left-4 -bottom-4 opacity-10">
+<span class="material-symbols-outlined text-[120px]" data-icon="auto_awesome">auto_awesome</span>
+</div>
+</div>
+<!-- Completed Tasks Feed -->
+<div class="bg-white/40 backdrop-blur-sm p-6 rounded-lg border border-surface-container-highest">
+<h3 class="font-bold text-lg mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-tertiary" data-icon="verified">verified</span>
+                    הושלמו לאחרונה
+                </h3>
+<div class="space-y-4">
+<div class="flex items-center gap-3 opacity-60">
+<div class="w-8 h-8 rounded-full bg-tertiary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-sm text-on-tertiary-container filled-icon" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div class="text-sm">
+<span class="font-bold">סם</span> הוציא את הזבל
+                            <div class="text-[10px] uppercase font-bold text-on-surface-variant">לפני 15 דקות</div>
+</div>
+</div>
+<div class="flex items-center gap-3 opacity-60">
+<div class="w-8 h-8 rounded-full bg-tertiary-container flex items-center justify-center">
+<span class="material-symbols-outlined text-sm text-on-tertiary-container filled-icon" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<div class="text-sm">
+<span class="font-bold">אלכס</span> שאב את המסדרון
+                            <div class="text-[10px] uppercase font-bold text-on-surface-variant">לפני שעתיים</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- FAB: Add Task -->
+<button class="fixed bottom-24 left-6 w-16 h-16 bg-gradient-to-br from-primary to-primary-container text-white rounded-full shadow-lg flex items-center justify-center hover:scale-110 active:scale-90 transition-all z-50">
+<span class="material-symbols-outlined text-3xl" data-icon="add_task">add_task</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 bg-white/80 dark:bg-stone-900/80 backdrop-blur-md rounded-t-[3rem] shadow-[0_-8px_32px_rgba(73,38,4,0.06)]">
+<a class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full transition-transform active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">לוח בקרה</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#974300] to-[#f98c49] text-white rounded-full px-6 py-2 transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined filled-icon" data-icon="checklist" style="font-variation-settings: 'FILL' 1;">checklist</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">משימות</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full transition-transform active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">יומן</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full transition-transform active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_basket">shopping_basket</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">קניות</span>
+</a>
+</nav>
+</body></html>
+
+<!-- מטלות הבית -->
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="he"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>הבית שלנו - לוח בקרה משפחתי</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-container": "#f98c49",
+              "background": "#fff4ef",
+              "on-secondary-fixed-variant": "#005291",
+              "on-surface-variant": "#7e522c",
+              "secondary-dim": "#005190",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#ffede3",
+              "on-secondary": "#edf3ff",
+              "primary": "#974300",
+              "inverse-on-surface": "#c79266",
+              "secondary-fixed-dim": "#9dc6ff",
+              "on-primary-fixed-variant": "#572400",
+              "on-secondary-fixed": "#003561",
+              "on-tertiary": "#c5ffe7",
+              "secondary-container": "#b6d4ff",
+              "error-container": "#f95630",
+              "surface-variant": "#ffd5b6",
+              "surface-container-high": "#ffdcc3",
+              "on-primary": "#fff0e9",
+              "primary-fixed-dim": "#e87f3d",
+              "primary-fixed": "#f98c49",
+              "on-error": "#ffefec",
+              "tertiary-fixed": "#76f0c7",
+              "surface-container-highest": "#ffd5b6",
+              "on-tertiary-container": "#005843",
+              "secondary": "#005da4",
+              "surface-container": "#ffe3d0",
+              "secondary-fixed": "#b6d4ff",
+              "primary-dim": "#843a00",
+              "on-tertiary-fixed-variant": "#00624b",
+              "tertiary-container": "#76f0c7",
+              "on-primary-fixed": "#1a0600",
+              "on-tertiary-fixed": "#004332",
+              "error-dim": "#b92902",
+              "on-secondary-container": "#004982",
+              "surface-tint": "#974300",
+              "tertiary-fixed-dim": "#67e1ba",
+              "surface-bright": "#fff4ef",
+              "inverse-primary": "#f98c49",
+              "outline": "#9d6c44",
+              "inverse-surface": "#1b0a00",
+              "on-background": "#492604",
+              "on-primary-container": "#491d00",
+              "tertiary": "#006850",
+              "on-surface": "#492604",
+              "surface-dim": "#ffcaa1",
+              "outline-variant": "#d9a175",
+              "error": "#b02500",
+              "surface": "#fff4ef",
+              "tertiary-dim": "#005b46",
+              "on-error-container": "#520c00"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      body {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-[#fff4ef] dark:bg-stone-950 w-full top-0 px-6 py-4 sticky z-50">
+<div class="flex justify-between items-center w-full max-w-screen-xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="relative">
+<div class="absolute -inset-1 bg-secondary-fixed-dim blur-lg opacity-40 rounded-full"></div>
+<img alt="צילום קבוצתי של המשפחה" class="w-12 h-12 rounded-full object-cover relative z-10 border-2 border-surface-container-lowest" data-alt="צילום משפחתי שמח בגינה חמימה" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmYspahCiBn6-Fgli4_hf52zvnsfN1jRIrJsKNa1JU6VjrCiJABVKxpj6xsKf6LM02WKL_PnS_d0ths3kZTy9EG-PVRqY8Ad-309anyYcBMqZQFeBh1oKKiaoEma8vnO85kT4cL4P061fpq2wspbSz_LozUj3IA3rjrn9ERPOUJLogPlHIUzk6LmnZOn-AT0Qb3K5Bqq9BY2IwbZrD7jSC5GOXRxFOLF5k9_yFbD0ZG7SsktO7hWVOKE6h3s2YvJ_Jo8LdIIsvpQtC"/>
+</div>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold text-2xl tracking-tight text-[#974300] dark:text-[#f98c49]">הבית שלנו</h1>
+</div>
+<button class="text-[#974300] dark:text-[#f98c49] hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined" data-icon="group_add">group_add</span>
+</button>
+</div>
+</header>
+<main class="max-w-screen-xl mx-auto px-6 mt-8 space-y-8">
+<!-- Welcome Greeting Section -->
+<section class="relative overflow-hidden rounded-xl bg-surface-container-low p-8">
+<div class="relative z-10">
+<h2 class="text-4xl font-bold tracking-tight text-on-surface mb-2">בוקר טוב, משפחה!</h2>
+<p class="text-on-surface-variant body-lg max-w-md">היום הוא דף חדש ונקי. רוב מטלות הבוקר שלכם כבר מתקדמות בצורה נפלאה.</p>
+</div>
+<div class="absolute left-[-5%] bottom-[-20%] w-64 h-64 bg-primary-container opacity-10 rounded-full blur-3xl"></div>
+</section>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Tasks for Today Summary (Bento Large) -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-lg p-8 shadow-[0_8px_32px_rgba(73,38,4,0.04)]">
+<div class="flex justify-between items-end mb-8">
+<div>
+<h3 class="text-2xl font-bold tracking-tight">המשימות להיום</h3>
+<p class="text-on-surface-variant text-sm mt-1">12 מתוך 20 משימות הושלמו על ידי המשפחה</p>
+</div>
+<span class="material-symbols-outlined text-primary text-3xl" data-icon="checklist">checklist</span>
+</div>
+<div class="space-y-6">
+<!-- Progress Item: Mom -->
+<div class="space-y-2">
+<div class="flex justify-between items-center text-sm font-semibold">
+<span class="flex items-center gap-2">אמא <span class="w-1.5 h-1.5 rounded-full bg-primary"></span></span>
+<span class="text-on-surface-variant">80%</span>
+</div>
+<div class="h-3 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-l from-primary to-primary-container rounded-full" style="width: 80%"></div>
+</div>
+</div>
+<!-- Progress Item: Dad -->
+<div class="space-y-2">
+<div class="flex justify-between items-center text-sm font-semibold">
+<span class="flex items-center gap-2">אבא <span class="w-1.5 h-1.5 rounded-full bg-secondary"></span></span>
+<span class="text-on-surface-variant">60%</span>
+</div>
+<div class="h-3 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-l from-secondary to-secondary-dim rounded-full" style="width: 60%"></div>
+</div>
+</div>
+<!-- Progress Item: Child -->
+<div class="space-y-2">
+<div class="flex justify-between items-center text-sm font-semibold">
+<span class="flex items-center gap-2">ליאור <span class="w-1.5 h-1.5 rounded-full bg-tertiary"></span></span>
+<span class="text-on-surface-variant">40%</span>
+</div>
+<div class="h-3 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-l from-tertiary to-tertiary-fixed-dim rounded-full" style="width: 40%"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Next Up (Activity/Chugim) Card -->
+<div class="md:col-span-4 bg-secondary-container text-on-secondary-container rounded-lg p-8 flex flex-col justify-between relative overflow-hidden">
+<div class="relative z-10">
+<div class="bg-surface-container-lowest/30 backdrop-blur-md w-fit p-3 rounded-xl mb-6">
+<span class="material-symbols-outlined text-2xl" data-icon="calendar_month">calendar_month</span>
+</div>
+<h3 class="text-xl font-bold mb-1">הבא בתור</h3>
+<p class="text-3xl font-black italic tracking-tighter">אימון כדורסל</p>
+<p class="mt-4 font-medium opacity-90">היום ב-16:30</p>
+<p class="text-sm opacity-75">חוג של ליאור • מרכז קהילתי</p>
+</div>
+<div class="absolute -left-8 -bottom-8 opacity-20">
+<span class="material-symbols-outlined text-[120px]" data-icon="sports_basketball">sports_basketball</span>
+</div>
+</div>
+<!-- Groceries Widget -->
+<div class="md:col-span-4 bg-surface-container-highest rounded-lg p-6 flex flex-col gap-4">
+<div class="flex items-center justify-between">
+<h3 class="font-bold text-lg">קניות מהירות</h3>
+<span class="material-symbols-outlined" data-icon="shopping_basket">shopping_basket</span>
+</div>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container-lowest px-4 py-2 rounded-full text-xs font-bold text-on-surface-variant flex items-center gap-1">
+                        חלב <span class="material-symbols-outlined text-[14px]" data-icon="close">close</span>
+</span>
+<span class="bg-surface-container-lowest px-4 py-2 rounded-full text-xs font-bold text-on-surface-variant flex items-center gap-1">
+                        ביצים <span class="material-symbols-outlined text-[14px]" data-icon="close">close</span>
+</span>
+<span class="bg-surface-container-lowest px-4 py-2 rounded-full text-xs font-bold text-on-surface-variant flex items-center gap-1">
+                        קפה <span class="material-symbols-outlined text-[14px]" data-icon="close">close</span>
+</span>
+</div>
+<div class="mt-2 flex gap-2">
+<input class="flex-1 bg-surface-container-lowest border-none rounded-full px-4 text-sm focus:ring-2 focus:ring-primary-fixed" placeholder="הוספת פריט..." type="text"/>
+<button class="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center active:scale-90 transition-transform">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- Household Status (Asymmetric Card) -->
+<div class="md:col-span-8 bg-surface-container-low rounded-lg rounded-tl-[5rem] p-8 flex items-center gap-8 overflow-hidden">
+<div class="flex-1">
+<h3 class="text-xl font-bold mb-2">מצב הבית</h3>
+<p class="text-on-surface-variant text-sm mb-6">האווירה רגועה ומוכנה למעבר לערב נעים.</p>
+<div class="flex gap-4">
+<div class="text-center">
+<div class="w-12 h-12 rounded-full bg-tertiary-container flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-on-tertiary-container" data-icon="done_all" data-weight="fill" style="font-variation-settings: 'FILL' 1;">done_all</span>
+</div>
+<span class="text-[10px] font-bold">נקי</span>
+</div>
+<div class="text-center">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-primary" data-icon="nest_eco_leaf">nest_eco_leaf</span>
+</div>
+<span class="text-[10px] font-bold">22°C</span>
+</div>
+<div class="text-center">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center mb-1">
+<span class="material-symbols-outlined text-primary" data-icon="notifications_active">notifications_active</span>
+</div>
+<span class="text-[10px] font-bold">2 התראות</span>
+</div>
+</div>
+</div>
+<div class="hidden sm:block">
+<img alt="חלל פנימי נעים" class="w-48 h-32 rounded-lg object-cover -rotate-3 shadow-lg" data-alt="סלון מודרני נעים ומינימליסטי עם תאורה חמה" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLiP4b1JtNaUx_xcKpSQt4FKscZB3B32qcQdBqaK7IcFmKw_zslzhVhocfIU9TivggZs7bptIKigoc_70btk_u9bhOBHnREhqKRYsItmEsdY4krqlnNKSkclkYtJKdhh2qXG7p4VhdMSnzwLU-GpWgmGVvg798X-kQkVdFZvZ9aYY9S_-wmD4O85FKrBBlmcweSxQk8IA-Abp2C7NyS4ZsTNFAbqJgrImIq1WDxnQil2DGnfYRFFME78XDHsnbJUjYmlJKAChJmg35"/>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 bg-white/80 dark:bg-stone-900/80 backdrop-blur-md rounded-t-[3rem] pb-safe shadow-[0_-8px_32px_rgba(73,38,4,0.06)]">
+<button class="flex flex-col items-center justify-center bg-gradient-to-br from-[#974300] to-[#f98c49] text-white rounded-full px-6 py-2 transition-all active:scale-90 duration-300">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">לוח בקרה</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full transition-all active:scale-90 duration-300">
+<span class="material-symbols-outlined" data-icon="checklist">checklist</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">משימות</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full transition-all active:scale-90 duration-300">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">יומן</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full transition-all active:scale-90 duration-300">
+<span class="material-symbols-outlined" data-icon="shopping_basket">shopping_basket</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">קניות</span>
+</button>
+</nav>
+<!-- Floating Action Button (Only on appropriate screens) -->
+<button class="fixed bottom-24 left-6 w-14 h-14 bg-gradient-to-br from-primary to-primary-container text-white rounded-full shadow-xl flex items-center justify-center active:scale-90 transition-transform duration-200 z-40">
+<span class="material-symbols-outlined text-2xl" data-icon="add">add</span>
+</button>
+</body></html>
+
+<!-- לוח בקרה משפחתי -->
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="he"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>לוח שנה משפחתי - Our Hearth</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-container": "#f98c49",
+              "background": "#fff4ef",
+              "on-secondary-fixed-variant": "#005291",
+              "on-surface-variant": "#7e522c",
+              "secondary-dim": "#005190",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#ffede3",
+              "on-secondary": "#edf3ff",
+              "primary": "#974300",
+              "inverse-on-surface": "#c79266",
+              "secondary-fixed-dim": "#9dc6ff",
+              "on-primary-fixed-variant": "#572400",
+              "on-secondary-fixed": "#003561",
+              "on-tertiary": "#c5ffe7",
+              "secondary-container": "#b6d4ff",
+              "error-container": "#f95630",
+              "surface-variant": "#ffd5b6",
+              "surface-container-high": "#ffdcc3",
+              "on-primary": "#fff0e9",
+              "primary-fixed-dim": "#e87f3d",
+              "primary-fixed": "#f98c49",
+              "on-error": "#ffefec",
+              "tertiary-fixed": "#76f0c7",
+              "surface-container-highest": "#ffd5b6",
+              "on-tertiary-container": "#005843",
+              "secondary": "#005da4",
+              "surface-container": "#ffe3d0",
+              "secondary-fixed": "#b6d4ff",
+              "primary-dim": "#843a00",
+              "on-tertiary-fixed-variant": "#00624b",
+              "tertiary-container": "#76f0c7",
+              "on-primary-fixed": "#1a0600",
+              "on-tertiary-fixed": "#004332",
+              "error-dim": "#b92902",
+              "on-secondary-container": "#004982",
+              "surface-tint": "#974300",
+              "tertiary-fixed-dim": "#67e1ba",
+              "surface-bright": "#fff4ef",
+              "inverse-primary": "#f98c49",
+              "outline": "#9d6c44",
+              "inverse-surface": "#1b0a00",
+              "on-background": "#492604",
+              "on-primary-container": "#491d00",
+              "tertiary": "#006850",
+              "on-surface": "#492604",
+              "surface-dim": "#ffcaa1",
+              "outline-variant": "#d9a175",
+              "error": "#b02500",
+              "surface": "#fff4ef",
+              "tertiary-dim": "#005b46",
+              "on-error-container": "#520c00"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen pb-24 rtl">
+<!-- TopAppBar -->
+<nav class="w-full top-0 px-6 py-4 bg-[#fff4ef] dark:bg-stone-950 flex justify-between items-center w-full max-w-screen-xl mx-auto">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden bg-surface-container">
+<img alt="תמונה משפחתית" class="w-full h-full object-cover" data-alt="משפחה מאושרת צוחקת יחד בטבע" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9xoITL6ZRH22ynUwm00VRg-VO1Ng1Wkt-AbytSKMNx_Bwxg5yrqSUUvOqFFhJS6nh_O0bBP2zp2HN9rmoe6APH9zOWVXiNgr_6Uurpy7UxB5Fen_HMznAcoolebWm3740aGGiSz7eRqjpWVl3zfLKxdO2EdcU4HaLXbpaBRSW7IuFYzwJYbMeW_1-5WJg_x8rfFEkmJxshrUSo0q40j6hz9iP8Q1TXuCKlSXxq92jdMBBFi9r-TFlRUyRI_jif98Sk0GNvi8vo7pD"/>
+</div>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold text-2xl tracking-tight text-[#974300] dark:text-[#f98c49]">Our Hearth</h1>
+</div>
+<button class="text-[#974300] dark:text-[#f98c49] hover:opacity-80 transition-opacity active:scale-95 duration-200">
+<span class="material-symbols-outlined text-3xl">group_add</span>
+</button>
+</nav>
+<!-- Main Content: Weekly Calendar View -->
+<main class="max-w-screen-xl mx-auto px-6 mt-4">
+<!-- Today Header & Date Navigation -->
+<header class="mb-8 flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<p class="text-on-surface-variant font-medium tracking-wide uppercase text-xs mb-1">היום יום שני</p>
+<h2 class="text-4xl font-extrabold tracking-tight text-on-surface">12 בספטמבר</h2>
+</div>
+<div class="flex gap-2 bg-surface-container-low p-2 rounded-xl">
+<button class="w-12 h-12 flex items-center justify-center rounded-lg bg-surface-container-highest text-on-surface">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+<button class="px-6 h-12 flex items-center justify-center rounded-lg bg-surface-container-highest text-on-surface font-bold">
+                    השבוע
+                </button>
+<button class="w-12 h-12 flex items-center justify-center rounded-lg bg-surface-container-highest text-on-surface">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+</div>
+</header>
+<!-- Family Member Halo Filter (Signature Component) -->
+<section class="flex gap-4 overflow-x-auto pb-6 no-scrollbar">
+<div class="relative flex-shrink-0 flex flex-col items-center gap-2">
+<div class="absolute inset-0 bg-secondary-fixed-dim blur-xl opacity-20 scale-150 rounded-full"></div>
+<div class="relative w-16 h-16 rounded-full border-4 border-primary p-0.5">
+<img alt="אמא" class="w-full h-full object-cover rounded-full" data-alt="דיוקן של אישה מחייכת" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeL04vW1rAK-tUJ9ohRhS2efaTXJanYjQYATjh-zA14ajJA8WHE_EdBOGcS3RJvoI8kTs9gImhSn3b6dbyXarH3bbEnRO2F6CIzDCjXyTPfZEd9U5Zss9U5iATA_w2h4qHZPaiyuZb6mqZaX5u2wq2fGkxSz7Ls8xs33H6B6SjtfV_geCwhcMJ96vwPjvASqpvroMBO0dyuwFTPfuKG6dzZz09Ybey3idwS66s0MniTb7cVASD-wtegkPESBVvvy1HiaZJE-V_5GSD"/>
+</div>
+<span class="text-xs font-bold text-primary">כולם</span>
+</div>
+<div class="flex-shrink-0 flex flex-col items-center gap-2 opacity-60">
+<div class="w-16 h-16 rounded-full p-0.5">
+<img alt="אבא" class="w-full h-full object-cover rounded-full" data-alt="דיוקן של גבר מחייך" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY-B21UB_QSuzVf3O5PX7tbVtyzeFMokfoVpqg3OLUOA9KLfEUVL7RhnFjZVColFBa584zEdOi7PNV01JHbvyPg-wkZbP5N6w0jWZJX5bL15fORXjIcXZBdJUHjSMYhyLWoglXZAjtHBNuADjWjEljAeIZ7ewK8V3hgnbZFpQFJnvlcUt3WPqZvKSimLkx1Zb5VsMOVC3kVNK0Qj9pvXf_RYiCVzuKLk5ibEfqFnkjgRyyP5LjdtWpxRP3t8GUhyV95j20yTItNbDc"/>
+</div>
+<span class="text-xs font-bold">אבא</span>
+</div>
+<div class="flex-shrink-0 flex flex-col items-center gap-2 opacity-60">
+<div class="w-16 h-16 rounded-full p-0.5">
+<img alt="ליאור" class="w-full h-full object-cover rounded-full" data-alt="ילד צעיר ועליז מחייך" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZzE04ttQcn0Uzm7tX8U7qrOUuHdE2hXyHXz5uzthnEP8ydK-MnAOV1OeiA8uLz9N_E1eGZeDmgHpZasr5HBhbQHdu8aUkOnmYg78a-E8mbtc2WBwVDka8lu0x5zhQMQNjnKZO5A4TT7Zo17hGJOekpMKfEVA9Sip1FrjM23XpOJA76Gj7F2zk-AVsqexglS10VZ2m6fk3nOqJG_iBSA_Wd-pNnMW1sM7etSxAEtn8zsUl3Eu8VqSAJeCr6iWfuCZ_8NLNtoF6kJH_"/>
+</div>
+<span class="text-xs font-bold">ליאור</span>
+</div>
+<div class="flex-shrink-0 flex flex-col items-center gap-2 opacity-60">
+<div class="w-16 h-16 rounded-full p-0.5">
+<img alt="מיה" class="w-full h-full object-cover rounded-full" data-alt="ילדה צעירה עם שיער קלוע" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCaV8OdSg1Si5G4ylVE0DJjgLGAoWH4A3l1UuAwHmG5LUetCsUZmm_FKrOctAE7JOlpapru6DcZELkohSZLzEpFbW4NpdPmINizM5ZgO8QKVDGiwJBTbJZEwOUdvQfbsKQyEdmU_URMVPA8RMzNpkf6THDnnOW_eIIFXaPQc_gcZ5-gwdAE0udPgyxt07pDv09kavVpBW9DT522bJU9abF79RqQoGSzj5A0hMyUPOr6HBG2ZVYVpNV4IPnXrqitUAYMZlJmI4giUSCu"/>
+</div>
+<span class="text-xs font-bold">מיה</span>
+</div>
+</section>
+<!-- Weekly Bento Calendar Grid -->
+<div class="grid grid-cols-1 md:grid-cols-7 gap-4">
+<!-- Monday (Active/Today) -->
+<div class="md:col-span-2 bg-surface-container rounded-lg p-6 flex flex-col gap-4 ring-2 ring-primary">
+<div class="flex justify-between items-center">
+<h3 class="text-2xl font-black italic text-primary">שני</h3>
+<span class="bg-primary text-white text-[10px] px-2 py-1 rounded-full uppercase tracking-tighter">היום</span>
+</div>
+<div class="flex flex-col gap-3">
+<!-- Event Block: Mom -->
+<div class="bg-secondary-container p-4 rounded-lg flex flex-col gap-1 border-r-8 border-secondary">
+<span class="text-[10px] font-bold text-on-secondary-container tracking-widest uppercase">09:00 AM • אמא</span>
+<h4 class="font-bold text-on-secondary-container">ישיבת עבודה</h4>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="text-xs">שיחת זום</span>
+</div>
+</div>
+<!-- Event Block: Leo Soccer -->
+<div class="bg-surface-container-highest p-4 rounded-lg flex flex-col gap-1 border-r-8 border-primary">
+<span class="text-[10px] font-bold text-primary tracking-widest uppercase">04:30 PM • ליאור</span>
+<h4 class="font-bold text-on-surface">אימון כדורגל ⚽</h4>
+<div class="flex items-center gap-1 mt-1">
+<span class="material-symbols-outlined text-sm">location_on</span>
+<span class="text-xs">מגרש ב', סנטרל פארק</span>
+</div>
+</div>
+<!-- Event Block: Family Dinner -->
+<div class="bg-tertiary-container p-4 rounded-lg flex flex-col gap-1 border-r-8 border-tertiary">
+<span class="text-[10px] font-bold text-on-tertiary-container tracking-widest uppercase">07:00 PM • משפחה</span>
+<h4 class="font-bold text-on-tertiary-container">ערב טאקו 🌮</h4>
+<span class="text-xs">בבית</span>
+</div>
+</div>
+</div>
+<!-- Tuesday -->
+<div class="bg-surface-container-low rounded-lg p-5 flex flex-col gap-4">
+<h3 class="text-xl font-bold text-on-surface-variant">שלישי</h3>
+<div class="flex flex-col gap-2">
+<div class="bg-surface-container-highest p-3 rounded-md border-r-4 border-primary">
+<p class="text-[9px] font-bold text-primary">03:00 PM • מיה</p>
+<p class="text-sm font-bold">חוג אמנות 🎨</p>
+</div>
+<div class="bg-secondary-container p-3 rounded-md border-r-4 border-secondary">
+<p class="text-[9px] font-bold text-secondary">06:00 PM • אבא</p>
+<p class="text-sm font-bold">יוגה</p>
+</div>
+</div>
+</div>
+<!-- Wednesday -->
+<div class="bg-surface-container-low rounded-lg p-5 flex flex-col gap-4">
+<h3 class="text-xl font-bold text-on-surface-variant">רביעי</h3>
+<div class="flex flex-col gap-2">
+<div class="bg-surface-container-highest p-3 rounded-md border-r-4 border-primary">
+<p class="text-[9px] font-bold text-primary">04:30 PM • ליאור</p>
+<p class="text-sm font-bold">שיעור פסנתר 🎹</p>
+</div>
+</div>
+</div>
+<!-- Thursday -->
+<div class="bg-surface-container-low rounded-lg p-5 flex flex-col gap-4">
+<h3 class="text-xl font-bold text-on-surface-variant">חמישי</h3>
+<div class="flex flex-col gap-2">
+<div class="bg-surface-container-highest p-3 rounded-md border-r-4 border-primary">
+<p class="text-[9px] font-bold text-primary">05:00 PM • מיה</p>
+<p class="text-sm font-bold">חוג שחייה 🏊‍♀️</p>
+</div>
+</div>
+</div>
+<!-- Friday (Bento style wide) -->
+<div class="md:col-span-2 bg-surface-container-low rounded-lg p-5 flex flex-col gap-4">
+<h3 class="text-xl font-bold text-on-surface-variant">שישי</h3>
+<div class="grid grid-cols-1 gap-2">
+<div class="bg-tertiary-container p-3 rounded-md border-r-4 border-tertiary flex justify-between items-center">
+<div>
+<p class="text-[9px] font-bold text-tertiary">06:30 PM • משפחה</p>
+<p class="text-sm font-bold">ערב סרט 🍿</p>
+</div>
+<span class="material-symbols-outlined text-tertiary">movie</span>
+</div>
+</div>
+</div>
+<!-- Weekend (Sat/Sun combined) -->
+<div class="md:col-span-7 mt-2 grid grid-cols-1 md:grid-cols-2 gap-4">
+<div class="bg-surface-container-highest/40 p-5 rounded-lg border-2 border-dashed border-outline-variant/30 flex justify-between items-center">
+<div class="flex flex-col">
+<span class="text-lg font-bold">שבת</span>
+<span class="text-sm opacity-60">אין אירועים מתוכננים עדיין</span>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+<div class="bg-surface-container-highest/40 p-5 rounded-lg border-2 border-dashed border-outline-variant/30 flex justify-between items-center">
+<div class="flex flex-col">
+<span class="text-lg font-bold">ראשון</span>
+<span class="text-sm opacity-60">ביקור אצל סבתא (טרם נקבע)</span>
+</div>
+<button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">add</span>
+</button>
+</div>
+</div>
+</div>
+</main>
+<!-- Contextual FAB -->
+<button class="fixed bottom-24 left-6 w-16 h-16 rounded-full bg-gradient-to-br from-[#974300] to-[#f98c49] text-white shadow-xl flex items-center justify-center active:scale-90 transition-transform duration-300 z-50">
+<span class="material-symbols-outlined text-3xl">add</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 bg-white/80 dark:bg-stone-900/80 backdrop-blur-md fixed bottom-0 w-full rounded-t-[3rem] pb-safe shadow-[0_-8px_32px_rgba(73,38,4,0.06)]">
+<div class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full active:scale-90 transition-transform duration-300">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">לוח בקרה</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full active:scale-90 transition-transform duration-300">
+<span class="material-symbols-outlined">checklist</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">משימות</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-gradient-to-br from-[#974300] to-[#f98c49] text-white rounded-full px-6 py-2 transition-all active:scale-90 transition-transform duration-300">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">לוח שנה</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full active:scale-90 transition-transform duration-300">
+<span class="material-symbols-outlined">shopping_basket</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">קניות</span>
+</div>
+</nav>
+</body></html>
+
+<!-- לוח שנה משפחתי -->
+<!DOCTYPE html>
+
+<html class="light" dir="rtl" lang="he"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>רשימת קניות - Our Hearth</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary-container": "#f98c49",
+              "background": "#fff4ef",
+              "on-secondary-fixed-variant": "#005291",
+              "on-surface-variant": "#7e522c",
+              "secondary-dim": "#005190",
+              "surface-container-lowest": "#ffffff",
+              "surface-container-low": "#ffede3",
+              "on-secondary": "#edf3ff",
+              "primary": "#974300",
+              "inverse-on-surface": "#c79266",
+              "secondary-fixed-dim": "#9dc6ff",
+              "on-primary-fixed-variant": "#572400",
+              "on-secondary-fixed": "#003561",
+              "on-tertiary": "#c5ffe7",
+              "secondary-container": "#b6d4ff",
+              "error-container": "#f95630",
+              "surface-variant": "#ffd5b6",
+              "surface-container-high": "#ffdcc3",
+              "on-primary": "#fff0e9",
+              "primary-fixed-dim": "#e87f3d",
+              "primary-fixed": "#f98c49",
+              "on-error": "#ffefec",
+              "tertiary-fixed": "#76f0c7",
+              "surface-container-highest": "#ffd5b6",
+              "on-tertiary-container": "#005843",
+              "secondary": "#005da4",
+              "surface-container": "#ffe3d0",
+              "secondary-fixed": "#b6d4ff",
+              "primary-dim": "#843a00",
+              "on-tertiary-fixed-variant": "#00624b",
+              "tertiary-container": "#76f0c7",
+              "on-primary-fixed": "#1a0600",
+              "on-tertiary-fixed": "#004332",
+              "error-dim": "#b92902",
+              "on-secondary-container": "#004982",
+              "surface-tint": "#974300",
+              "tertiary-fixed-dim": "#67e1ba",
+              "surface-bright": "#fff4ef",
+              "inverse-primary": "#f98c49",
+              "outline": "#9d6c44",
+              "inverse-surface": "#1b0a00",
+              "on-background": "#492604",
+              "on-primary-container": "#491d00",
+              "tertiary": "#006850",
+              "on-surface": "#492604",
+              "surface-dim": "#ffcaa1",
+              "outline-variant": "#d9a175",
+              "error": "#b02500",
+              "surface": "#fff4ef",
+              "tertiary-dim": "#005b46",
+              "on-error-container": "#520c00"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #fff4ef;
+            color: #492604;
+        }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="min-h-screen pb-32">
+<!-- TopAppBar -->
+<nav class="bg-[#fff4ef] dark:bg-stone-950 w-full top-0 px-6 py-4 flex justify-between items-center w-full max-w-screen-xl mx-auto z-50 sticky">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Happy family laughing together in kitchen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8UKhGoxlXmVfntUxJB8u0dQBizdHdqQkPJ9lhcIlTNdnEozV9zxSu-F6F9fbfSkoLp38ixGJunNrSb12PC5JZKo0KxtIPWcg9xITNB4AK-zwi5yHrAcpMt1LaUjR24ODTX_8kTKl7Hj3TBheLOQm40kwJql14LWO-cliZ-jql7cgpw8BfE5-S-Ytr0G06IiKNPLAZNm60RZXGu5KETuFXH3hnTUoeGIvrrDedKeiFVlZcwcR0FTy9pULpO8FFJYEZESYMgfjC5R7s"/>
+</div>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold text-2xl tracking-tight text-[#974300] dark:text-[#f98c49]">Our Hearth</h1>
+</div>
+<button class="hover:opacity-80 transition-opacity active:scale-95 duration-200 text-[#974300] dark:text-[#f98c49]">
+<span class="material-symbols-outlined" data-icon="group_add">group_add</span>
+</button>
+</nav>
+<main class="max-w-screen-md mx-auto px-4 mt-4 space-y-8">
+<!-- Shopping List Header -->
+<header class="flex justify-between items-end">
+<div>
+<p class="text-on-surface-variant font-semibold tracking-wide uppercase text-[0.65rem] mb-1">דברים שחייבים כל שבוע</p>
+<h2 class="text-4xl font-extrabold tracking-tight text-on-surface">רשימת קניות</h2>
+</div>
+<div class="flex space-x-reverse -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-background bg-secondary-container flex items-center justify-center text-[10px] font-bold text-on-secondary-container">MJ</div>
+<div class="w-8 h-8 rounded-full border-2 border-background bg-tertiary-container flex items-center justify-center text-[10px] font-bold text-on-tertiary-container">RK</div>
+<div class="w-8 h-8 rounded-full border-2 border-background bg-primary-fixed flex items-center justify-center text-[10px] font-bold text-on-primary-fixed">+2</div>
+</div>
+</header>
+<!-- Category: Produce -->
+<section class="space-y-4">
+<h3 class="flex items-center gap-2 px-2">
+<span class="material-symbols-outlined text-primary scale-75" data-icon="eco">eco</span>
+<span class="font-bold text-on-surface text-lg">ירקות ופירות</span>
+</h3>
+<div class="bg-surface-container-low rounded-lg p-2 space-y-1">
+<!-- List Item -->
+<div class="bg-surface-container-lowest rounded-md p-4 flex items-center justify-between group hover:bg-surface-container transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-6 h-6 rounded-full border-2 border-primary/20 flex items-center justify-center group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-primary text-[16px] opacity-0 group-hover:opacity-100" data-icon="check">check</span>
+</div>
+<span class="font-medium text-on-surface">תפוחים אורגניים</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant/60">אמא</span>
+<div class="w-6 h-6 rounded-full bg-secondary-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a smiling middle-aged woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC68GFxEF8bI5WfFvsxgw7mjYPQYRXiku47WZ6BQ7J6l6KSSmhWPth4-vxShpmxDMr-GJu_4lQlNSTwZsRnEsgZXtfcOsJHKtR7ptUddK-L776lEs9WVzcyDh6WBtUIycbzIQuu3udNazZdS9kPQmQQi-jwjNJ4qXfwCNGVmBDl0DWCjZ7DGtF8KeMbR95OX8rRAwvSj-6j9G4XnJowOvr0SHFNQ9N02rNflrOpB7ZyDYjVYacpnEjp7sZ-TtlRbmUuIO_iDyyKJaZl"/>
+</div>
+</div>
+</div>
+<!-- Checked Item -->
+<div class="bg-surface-container-low/50 rounded-md p-4 flex items-center justify-between opacity-60">
+<div class="flex items-center gap-4">
+<div class="w-6 h-6 rounded-full bg-tertiary flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-[16px]" data-icon="check" style="font-variation-settings: 'FILL' 1;">check</span>
+</div>
+<span class="font-medium text-on-surface line-through">בייבי תרד</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant/60">אבא</span>
+<div class="w-6 h-6 rounded-full bg-tertiary-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a friendly middle-aged man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBflifEyqAvTKEANUAMCpcuEv1bbDaoMgDEDU14QYYqn6OUnb8deJn9zEjjsmElV-Nqic56IGEwniMH5D4OgX3NhDKLwVuIw67dH9gBGfIc8vrayE9vbj6N14FgACoOwwrDWWI4ZNXrm7hFqnI32y3ek9m_x8V-pTi6kx9FKQgU3ip5ouAwjOMfKOsZSuEIG2-4wifHEV9zAU_-wdWmQ_Krx591pKO-HMd6hPhAEg_fuwK4G33NH4NswOvHyZNI-STk3d8xuQDejewz"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Dairy -->
+<section class="space-y-4">
+<h3 class="flex items-center gap-2 px-2">
+<span class="material-symbols-outlined text-primary scale-75" data-icon="egg_alt">egg_alt</span>
+<span class="font-bold text-on-surface text-lg">מוצרי חלב</span>
+</h3>
+<div class="bg-surface-container-low rounded-lg p-2 space-y-1">
+<div class="bg-surface-container-lowest rounded-md p-4 flex items-center justify-between group hover:bg-surface-container transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-6 h-6 rounded-full border-2 border-primary/20 flex items-center justify-center group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-primary text-[16px] opacity-0 group-hover:opacity-100" data-icon="check">check</span>
+</div>
+<span class="font-medium text-on-surface">חלב שיבולת שועל</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant/60">ליאו</span>
+<div class="w-6 h-6 rounded-full bg-primary-fixed overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a young teenage boy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqpcn0HPm4WWRcNvJsWfaBkZMGtsNZlbAsO6eojcr9xJHT08ldn8hMKVa2yh8sB5LgSREs05FcCg_RI046DfNfB0fKkSvSjJoiUMs8RDtXKJ5J82PPSrFeKQjZ28RrdoPA8Pq8NT_Zhz8SsdMNyXfhkuTFhxaR2RA54noWvlDS9uDOUghWM83pTebKILzlZRrE2oR4p8R_vYBVJZqEweSPIhqAWwP8ua8vapNwAR7e4MMsGHRJ_ySLlwxHfiixciOe9hepXGGZ6l7-"/>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-md p-4 flex items-center justify-between group hover:bg-surface-container transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-6 h-6 rounded-full border-2 border-primary/20 flex items-center justify-center group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-primary text-[16px] opacity-0 group-hover:opacity-100" data-icon="check">check</span>
+</div>
+<span class="font-medium text-on-surface">יוגורט יווני</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant/60">אמא</span>
+<div class="w-6 h-6 rounded-full bg-secondary-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a smiling middle-aged woman" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCHk7YZoM3Ld_O_ox9qw7_GSRnDrMxz2gMUsiS0X74aQaa86Q3J2A4O397-K_Kv0pAO2BVmlJEQU0RG3P5NKQNkqS9PqCwHuDo-J8e75TVTyVUaJF1DPt4Y2uqsYgBBp7HmoChCUK_KizSEsx8Ad286WYzWTDemLR_vMvfb_-sEG4pMLu9BmXmGCpdzFoyhtg77Lv9WNkwCyxnEdISFHcfkPsHD4CbR3jlPmbG0c7Dk46fycdRXknOr234R42GhVJwgLjiaKstvYZDq"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Category: Pantry -->
+<section class="space-y-4">
+<h3 class="flex items-center gap-2 px-2">
+<span class="material-symbols-outlined text-primary scale-75" data-icon="inventory_2">inventory_2</span>
+<span class="font-bold text-on-surface text-lg">מזווה</span>
+</h3>
+<div class="bg-surface-container-low rounded-lg p-2 space-y-1">
+<div class="bg-surface-container-lowest rounded-md p-4 flex items-center justify-between group hover:bg-surface-container transition-colors cursor-pointer">
+<div class="flex items-center gap-4">
+<div class="w-6 h-6 rounded-full border-2 border-primary/20 flex items-center justify-center group-hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-primary text-[16px] opacity-0 group-hover:opacity-100" data-icon="check">check</span>
+</div>
+<span class="font-medium text-on-surface">לחם מחמצת</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="text-[10px] font-bold uppercase tracking-tighter text-on-surface-variant/60">אבא</span>
+<div class="w-6 h-6 rounded-full bg-tertiary-container overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Portrait of a friendly middle-aged man" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB71J4L0W-34HZufD1QcogtL0uRPmZ6tVWugpx4JaPSDkM3mZbNAERh36d1ThnXYb3mJjULv15Qphi4rvFYnKaU-eiUCl5gPnMTH9LYbKyJUSCID41gbjIYaIAddhnwvD9wjEkfwccMLYn3TjGiCXdM80lRpC4sBWgaqv4pEZFKYXbxVtAMCIOrTwyds_OIk7Cr5KYGuxdB8s-uyabN68izkecgdi-UXC3WBP4_DKcRE-e0mCSiVMc8ZrzA2Nx8Nr5KvFe9N2pOnPKs"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Floating Quick Add Bar -->
+<div class="fixed bottom-24 left-0 w-full px-4 z-40 pointer-events-none">
+<div class="max-w-screen-md mx-auto pointer-events-auto">
+<div class="bg-surface-container-lowest shadow-[0_8px_32px_rgba(73,38,4,0.12)] rounded-full p-2 flex items-center gap-3 backdrop-blur-xl border border-white/20">
+<div class="w-10 h-10 rounded-full bg-primary-container flex items-center justify-center text-white shrink-0">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</div>
+<input class="w-full bg-transparent border-none focus:ring-0 text-on-surface font-medium placeholder:text-on-surface-variant/40" placeholder="להוסיף מוצר לסל..." type="text"/>
+<div class="px-4 py-2 bg-surface-container-low rounded-full flex items-center gap-2 shrink-0">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="category">category</span>
+<span class="text-xs font-bold text-on-surface-variant">מזווה</span>
+</div>
+</div>
+</div>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 bg-white/80 dark:bg-stone-900/80 backdrop-blur-md rounded-t-[3rem] shadow-[0_-8px_32px_rgba(73,38,4,0.06)] pb-safe">
+<!-- Dashboard -->
+<a class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full active:scale-90 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">לוח בקרה</span>
+</a>
+<!-- Tasks -->
+<a class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full active:scale-90 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="checklist">checklist</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">משימות</span>
+</a>
+<!-- Calendar -->
+<a class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 px-4 py-2 hover:bg-[#ffede3] dark:hover:bg-stone-800 rounded-full active:scale-90 transition-transform duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">יומן</span>
+</a>
+<!-- Groceries (Active) -->
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#974300] to-[#f98c49] text-white rounded-full px-6 py-2 transition-all active:scale-90 duration-300" href="#">
+<span class="material-symbols-outlined" data-icon="shopping_basket" style="font-variation-settings: 'FILL' 1;">shopping_basket</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">קניות</span>
+</a>
+</nav>
+</body></html>
+
+<!-- רשימת קניות משותפת -->
+<!DOCTYPE html>
+
+<html dir="rtl" lang="he"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta_Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-fixed-dim": "#67e1ba",
+              "outline": "#9d6c44",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-container": "#004982",
+              "on-background": "#492604",
+              "background": "#fff4ef",
+              "error": "#b02500",
+              "secondary-fixed-dim": "#9dc6ff",
+              "on-tertiary-fixed": "#004332",
+              "surface-container-low": "#ffede3",
+              "secondary-dim": "#005190",
+              "surface": "#fff4ef",
+              "surface-container-highest": "#ffd5b6",
+              "on-surface": "#492604",
+              "outline-variant": "#d9a175",
+              "on-secondary": "#edf3ff",
+              "surface-variant": "#ffd5b6",
+              "on-surface-variant": "#7e522c",
+              "primary": "#974300",
+              "secondary-fixed": "#b6d4ff",
+              "on-tertiary": "#c5ffe7",
+              "secondary": "#005da4",
+              "on-tertiary-fixed-variant": "#00624b",
+              "on-error-container": "#520c00",
+              "secondary-container": "#b6d4ff",
+              "surface-tint": "#974300",
+              "on-primary-fixed-variant": "#572400",
+              "on-primary-container": "#491d00",
+              "inverse-primary": "#f98c49",
+              "surface-bright": "#fff4ef",
+              "primary-dim": "#843a00",
+              "on-primary": "#fff0e9",
+              "tertiary-dim": "#005b46",
+              "surface-container": "#ffe3d0",
+              "inverse-surface": "#1b0a00",
+              "on-primary-fixed": "#1a0600",
+              "tertiary-fixed": "#76f0c7",
+              "surface-container-high": "#ffdcc3",
+              "primary-fixed": "#f98c49",
+              "on-secondary-fixed-variant": "#005291",
+              "primary-fixed-dim": "#e87f3d",
+              "tertiary": "#006850",
+              "on-tertiary-container": "#005843",
+              "surface-dim": "#ffcaa1",
+              "on-error": "#ffefec",
+              "tertiary-container": "#76f0c7",
+              "error-dim": "#b92902",
+              "on-secondary-fixed": "#003561",
+              "inverse-on-surface": "#c79266",
+              "primary-container": "#f98c49",
+              "error-container": "#f95630"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="w-full top-0 sticky z-40 bg-[#fff4ef] dark:bg-stone-950 flex items-center justify-between px-6 py-4 w-full">
+<button class="text-[#974300] dark:text-[#f98c49] active:scale-95 duration-200">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-['Plus_Jakarta_Sans'] font-bold text-2xl tracking-tight text-[#974300] dark:text-[#f98c49]">הפרופיל של ליאור</h1>
+<button class="text-[#974300] dark:text-[#f98c49] active:scale-95 duration-200">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</header>
+<main class="px-6 space-y-8 max-w-2xl mx-auto pt-4">
+<!-- Section 1: Header & Avatar -->
+<section class="flex flex-col items-center text-center">
+<div class="relative mb-6">
+<!-- Family Progress Orb (Signature Component) -->
+<div class="absolute inset-0 bg-secondary-fixed-dim/30 blur-3xl rounded-full -z-10 scale-150"></div>
+<div class="w-40 h-40 rounded-xl overflow-hidden p-1.5 bg-gradient-to-tr from-primary to-primary-container shadow-xl">
+<img alt="Lior" class="w-full h-full object-cover rounded-[1.25rem]" data-alt="Close up portrait of a smiling young boy" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCB8Ky64AzRLL9Ml9MTkt3vy5aMNu4SkFXUJHCsXZ4_M_tQwE901sXUUn9ST47nF6cB-cVKtRCm275sicpdA7tNNIUqv2u3j9_9LH2FdS2RA7QF8ShWus50K9CAaIX5nBaS_wGXVpNzTnO_ctyvOH_fU3ULFIU2KGKtwHIuxx6xCoXeqchLXyx6fyXkIu0Ofv4Ht8_PJswU0rZkY6CrzFe2v-dAztZoB4SHdcnUICBbSrJiOx8F6sbZeO9Edx_7RZKL2MN7EPoE5GHp"/>
+</div>
+<div class="absolute -bottom-4 left-1/2 -translate-x-1/2 whitespace-nowrap bg-tertiary text-on-tertiary px-4 py-1.5 rounded-full text-sm font-bold shadow-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1;">military_tech</span>
+                    Level 4 Hearthkeeper
+                </div>
+</div>
+</section>
+<!-- Section 2: Stats Grid -->
+<section class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-6 rounded-lg flex flex-col items-center justify-center text-center">
+<div class="w-12 h-12 bg-primary-container/20 text-primary rounded-full flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;">stars</span>
+</div>
+<span class="text-2xl font-extrabold text-primary">420</span>
+<span class="text-sm font-semibold opacity-70">נקודות</span>
+</div>
+<div class="bg-surface-container-low p-6 rounded-lg flex flex-col items-center justify-center text-center">
+<div class="w-12 h-12 bg-secondary-container/30 text-secondary rounded-full flex items-center justify-center mb-3">
+<span class="material-symbols-outlined text-3xl">checklist_rtl</span>
+</div>
+<span class="text-2xl font-extrabold text-secondary">8</span>
+<span class="text-sm font-semibold opacity-70">משימות בוצעו</span>
+</div>
+</section>
+<!-- Section 3: Weekly Goal Progress -->
+<section class="bg-surface-container p-6 rounded-lg">
+<div class="flex justify-between items-end mb-4">
+<h3 class="text-lg font-bold">היעד השבועי שלי</h3>
+<span class="text-primary font-extrabold">75%</span>
+</div>
+<div class="w-full h-4 bg-surface-container-highest rounded-full overflow-hidden p-0.5">
+<div class="h-full bg-gradient-to-l from-primary to-primary-container rounded-full w-[75%]"></div>
+</div>
+<p class="mt-4 text-sm font-medium text-on-surface-variant leading-relaxed">עוד 3 משימות כדי לזכות בפרס המשפחתי!</p>
+</section>
+<!-- Section 4: My Tasks (Asymmetric List) -->
+<section class="space-y-6">
+<div class="flex items-center justify-between">
+<h3 class="text-xl font-bold">המשימות שלי</h3>
+<span class="text-sm font-bold text-primary px-3 py-1 bg-primary-container/20 rounded-full">3 נותרו</span>
+</div>
+<div class="space-y-3">
+<!-- Task 1 -->
+<div class="bg-surface-container-low p-5 rounded-lg flex items-center gap-4 hover:bg-surface-container transition-colors group">
+<div class="w-14 h-14 bg-surface-container-highest rounded-full flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl text-primary-dim">flatware</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-lg">לשטוף כלים</h4>
+<p class="text-sm text-on-surface-variant">בוקר + צהריים</p>
+</div>
+<div class="bg-surface-container-highest text-primary font-bold px-3 py-2 rounded-xl text-sm">
+                        +20
+                    </div>
+</div>
+<!-- Task 2 -->
+<div class="bg-surface-container-low p-5 rounded-lg flex items-center gap-4 hover:bg-surface-container transition-colors group">
+<div class="w-14 h-14 bg-surface-container-highest rounded-full flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl text-primary-dim">cleaning_services</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-lg">לסדר את החדר</h4>
+<p class="text-sm text-on-surface-variant">כולל קיפול בגדים</p>
+</div>
+<div class="bg-surface-container-highest text-primary font-bold px-3 py-2 rounded-xl text-sm">
+                        +50
+                    </div>
+</div>
+<!-- Task 3 -->
+<div class="bg-surface-container-low p-5 rounded-lg flex items-center gap-4 hover:bg-surface-container transition-colors group">
+<div class="w-14 h-14 bg-surface-container-highest rounded-full flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-2xl text-primary-dim">pets</span>
+</div>
+<div class="flex-1">
+<h4 class="font-bold text-lg">להוציא את הכלב</h4>
+<p class="text-sm text-on-surface-variant">טיול של 15 דקות</p>
+</div>
+<div class="bg-surface-container-highest text-primary font-bold px-3 py-2 rounded-xl text-sm">
+                        +15
+                    </div>
+</div>
+</div>
+</section>
+<!-- Achievements Bento Snippet -->
+<section class="space-y-4">
+<h3 class="text-xl font-bold">הישגים אחרונים</h3>
+<div class="grid grid-cols-4 gap-3">
+<div class="aspect-square rounded-2xl bg-tertiary-container/30 flex items-center justify-center" title="Early Bird">
+<span class="material-symbols-outlined text-tertiary text-3xl" style="font-variation-settings: 'FILL' 1;">wb_sunny</span>
+</div>
+<div class="aspect-square rounded-2xl bg-secondary-container/30 flex items-center justify-center" title="Helper">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'FILL' 1;">volunteer_activism</span>
+</div>
+<div class="aspect-square rounded-2xl bg-surface-container flex items-center justify-center opacity-40">
+<span class="material-symbols-outlined text-outline-variant text-3xl">lock</span>
+</div>
+<div class="aspect-square rounded-2xl bg-surface-container flex items-center justify-center opacity-40">
+<span class="material-symbols-outlined text-outline-variant text-3xl">lock</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-end px-4 pb-6 pt-2 bg-[#fff4ef]/80 dark:bg-stone-950/80 backdrop-blur-md shadow-[0_-8px_32px_rgba(73,38,4,0.06)] rounded-t-[2rem]">
+<div class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 p-2 hover:opacity-80 transition-all duration-300 ease-out">
+<span class="material-symbols-outlined">home</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 p-2 hover:opacity-80 transition-all duration-300 ease-out">
+<span class="material-symbols-outlined">checklist</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Chores</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#492604] dark:text-stone-400 p-2 hover:opacity-80 transition-all duration-300 ease-out">
+<span class="material-symbols-outlined">military_tech</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Rewards</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-gradient-to-tr from-[#974300] to-[#f98c49] text-white rounded-full p-3 scale-110 -translate-y-2 shadow-lg transition-all duration-300 ease-out">
+<span class="material-symbols-outlined">face</span>
+<span class="font-['Plus_Jakarta_Sans'] text-xs font-semibold">Profile</span>
+</div>
+</nav>
+</body></html>
